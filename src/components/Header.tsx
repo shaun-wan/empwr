@@ -1,6 +1,6 @@
 'use client'
 
-import Menu from '@/components/icons/MenuIcon'
+import MenuIcon from '@/components/icons/MenuIcon'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
@@ -9,6 +9,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
+import ChatIcon from './icons/ChatIcon'
 
 const NavLink = ({
   href,
@@ -108,15 +109,18 @@ export default function Header() {
               </div>
 
               {/* Mobile Hamburger Menu Button */}
-              <div className="md:hidden">
+              <div className="flex flex-row items-center gap-6 md:hidden">
+                <Link href="/contact">
+                  <ChatIcon className="size-6 fill-orange-100" />
+                </Link>
                 <Button
                   className="hover:fill-primary focus:fill-primary rounded-xl fill-white"
                   size="icon-md"
-                  variant="default"
+                  variant="ghost"
                   onClick={() => setIsMobileMenuOpen(true)}
                   aria-label="Open menu"
                 >
-                  <Menu />
+                  <MenuIcon className="size-6" />
                 </Button>
               </div>
             </div>
