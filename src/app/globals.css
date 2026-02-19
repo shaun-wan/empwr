@@ -4,6 +4,48 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@theme {
+  --color-white: #fff;
+  --color-black: #000;
+
+  /* Primary color */
+  --color-orange-100: #fffbfa;
+  --color-orange-200: #ffc4b2;
+  --color-orange-300: #ffe6de;
+  --color-orange-400: #ff7e57;
+  --color-orange-500: #ff5522;
+  --color-orange-600: #e53600;
+  --color-orange-700: #cc441b;
+  --color-orange-800: #bf401a;
+  --color-orange-900: #993314;
+  --color-orange-1000: #ff5522;
+
+  /* Secondary color */
+  --color-teal-100: #f5fbfc;
+  --color-teal-200: #eff9fa;
+  --color-teal-300: #ffe6de;
+  --color-teal-400: #97d6df;
+  --color-teal-500: #88c1c9;
+  --color-teal-600: #ff5522;
+  --color-teal-700: #71a1a7;
+  --color-teal-800: #5b8086;
+  --color-teal-900: #446064;
+  --color-teal-1000: #354b4e;
+
+  --color-gray-100: #eee;
+  --color-gray-200: #e5e5e5;
+  --color-gray-300: #c9c9c9;
+  --color-gray-400: #696969;
+  --color-gray-500: #484848;
+  --color-gray-600: #404040;
+  --color-gray-700: #3c3c3c;
+  --color-gray-800: #303030;
+  --color-gray-900: #242424;
+  --color-gray-1000: #1c1c1c;
+
+  --color-error: #b3261e;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -49,21 +91,21 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: var(--color-black);
+  --foreground: var(--color-white);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
+  --primary: var(--color-orange-500);
+  --primary-foreground: var(--color-white);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
+  --destructive: var(--color-error);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
