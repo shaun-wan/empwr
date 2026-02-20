@@ -78,7 +78,6 @@ export default function Header() {
             <div className="mx-auto flex h-full items-center justify-between">
               <div className="shrink-0">
                 <Link href={NAV_LINK_URL.HOME}>
-                  {/* TODO: change logo dimension/asset */}
                   <Image
                     src="/images/logo-orange.svg"
                     alt="Empwr Logo"
