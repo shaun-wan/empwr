@@ -3,6 +3,7 @@ import Image from 'next/image'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import projectsData from '@/lib/data/projects.json'
 
 type Project = {
   title: string
@@ -10,40 +11,7 @@ type Project = {
   image: string
 }
 
-const projects: Project[] = [
-  {
-    title: 'ADIDAS Stella McCartney',
-    description: 'Inspiring the next generation about wellness and lifestyle',
-    image: '/images/work/1.png',
-  },
-  {
-    title: 'AirAsia Konnichiwa',
-    description: 'Join Jake and Tessa takes on Osaka.',
-    image: '/images/work/2.png',
-  },
-  {
-    title: "Julie's Pickleball Face-Off Match",
-    description:
-      'Celebrating bold new biscuit flavors with matches, free coaching, and public play through fitness and fun.',
-    image: '/images/work/3.jpg',
-  },
-  {
-    title: 'MONTIGO',
-    description: 'Inspiring the next generation about wellness and lifestyle',
-    image: '/images/work/4.png',
-  },
-  {
-    title: 'Heineken Champion Town',
-    description:
-      'Celebrating bold new biscuit flavors with matches, free coaching, and public play through fitness and fun.',
-    image: '/images/work/5.png',
-  },
-  {
-    title: 'Community Event Spotlight',
-    description: 'On-ground and digital collaboration to drive event participation.',
-    image: '/images/work/6.png',
-  },
-]
+const projects = projectsData as Project[]
 
 const ROW_PATTERNS = [
   [5, 3],
@@ -82,6 +50,7 @@ export default function Projects() {
               className={`group relative col-span-1 overflow-hidden rounded-2xl ${index >= 3 ? 'hidden md:block' : ''} ${getSpanClassName(index, projects.length)}`}
             >
               <div className="relative h-[300px] w-full md:h-[400px]">
+                {/* TODO: add hover transition to video */}
                 <Image
                   src={project.image}
                   alt={`${project.title} project cover`}

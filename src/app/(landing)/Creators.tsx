@@ -9,24 +9,15 @@ import { AspectRatio } from '@/components/ui/aspect-ratio'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import creatorsData from '@/lib/data/creators.json'
 
-// TODO: Refactor this into a file
-const creators = [
-  { name: 'Izzy the Fizzy', categories: ['Fashion'], image: '/images/creators/izzy.jpg' },
-  { name: 'Sarah', categories: ['Beauty', 'Lifestyle'], image: '/images/creators/sarah.jpg' },
-  { name: 'Sofyan K', categories: ['VFX', 'Travel'], image: '/images/creators/sofyan.jpg' },
-  {
-    name: 'Parvati Putri',
-    categories: ['Wellness', 'Beauty'],
-    image: '/images/creators/pravati.jpg',
-  },
-  {
-    name: 'David and the boys',
-    categories: ['Lifestyle', 'Kids'],
-    image: '/images/creators/david.jpg',
-  },
-  { name: 'Chewy', categories: ['Lifestyle', 'Dogs'], image: '/images/creators/chewy.jpg' },
-]
+type Creator = {
+  name: string
+  categories: string[]
+  image: string
+}
+
+const creators = creatorsData as Creator[]
 
 const CreatorCard = ({
   image,

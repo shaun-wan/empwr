@@ -2,6 +2,7 @@
 
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import testimonialsData from '@/lib/data/testimonials.json'
 import clsx from 'clsx'
 import Fade from 'embla-carousel-fade'
 import useEmblaCarousel from 'embla-carousel-react'
@@ -9,6 +10,15 @@ import Image from 'next/image'
 import { useCallback, useEffect, useState } from 'react'
 
 const QUOTE_ICON_PADDING_MOBILE = 'w-[50px]'
+
+type Testimonial = {
+  image: string
+  imageOrientation: string
+  brand: string
+  name: string
+  title: string
+  quote: string
+}
 
 const TestimonialBlock = ({
   name,
@@ -71,27 +81,7 @@ export default function Testimonials() {
   const [autoplayResetKey, setAutoplayResetKey] = useState(0)
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [Fade()])
 
-  // TODO: Refactor this into a file
-  const testimonials = [
-    {
-      image: '/images/brands/dutch-lady-logo.svg',
-      imageOrientation: 'portrait',
-      brand: 'Dutch Lady',
-      name: 'Savanah Wolf',
-      title: 'Marketing Lead',
-      quote:
-        "Partnering with empwr has been a game-changer. They consistently deliver top-tier talent that fits our culture perfectly. Their professionalism and speed make recruitment effortless. We couldn't ask for a better strategic partner",
-    },
-    {
-      image: '/images/brands/hotlink-logo.svg',
-      imageOrientation: 'landscape',
-      brand: 'Hotlink',
-      name: 'Mark Zuckerberg',
-      title: 'CEO of Meta',
-      quote:
-        "I love working with empwr. They are a great team and always deliver top-tier talent that fits our culture perfectly. Their professionalism and speed make recruitment effortless. We couldn't ask for a better strategic partner",
-    },
-  ]
+  const testimonials = testimonialsData as Testimonial[]
 
   const onScroll = useCallback((api: ReturnType<typeof useEmblaCarousel>[1]) => {
     if (!api) return
