@@ -1,4 +1,5 @@
 import Contact from '@/components/Contact'
+import Container from '@/components/ui/container'
 import About from './(landing)/About'
 import Creators from './(landing)/Creators'
 import Hero from './(landing)/Hero'
@@ -13,7 +14,9 @@ export default function LandingPage() {
       <Creators />
       <Projects />
       <Testimonials />
-      <Contact />
+      <Container>
+        <Contact />
+      </Container>
     </>
   )
 }
