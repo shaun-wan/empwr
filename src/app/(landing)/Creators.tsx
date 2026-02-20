@@ -93,7 +93,7 @@ export default function Creators() {
   )
 
   return (
-    <section className="z-50 w-full overflow-hidden">
+    <section className="mb-24 w-full overflow-hidden md:mb-32">
       <Container>
         <Typography variant="bodyMd" className="mb-4 text-xs">
           // OUR CREATORS
