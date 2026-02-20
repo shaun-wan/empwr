@@ -2,7 +2,7 @@
 
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
-import testimonialsData from '@/lib/data/testimonials.json'
+import testimonialsData from '@/data/testimonials.json'
 import clsx from 'clsx'
 import Fade from 'embla-carousel-fade'
 import useEmblaCarousel from 'embla-carousel-react'

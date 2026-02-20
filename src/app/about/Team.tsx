@@ -1,6 +1,6 @@
 import { Card, CardContent, CardDescription, CardTitle } from '@/components/ui/card'
 import Typography from '@/components/ui/typography'
-import teamMembers from '@/lib/data/team.json'
+import teamMembers from '@/data/team.json'
 import Image from 'next/image'
 
 export default function Team() {

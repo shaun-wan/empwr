@@ -1,7 +1,7 @@
 import PageHeader from '@/components/PageHeader'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
-import projectsData from '@/lib/data/projects/projects.json'
+import projectsData from '@/data/projects/projects.json'
 import { Project } from '@/lib/types'
 import { notFound } from 'next/navigation'
 
@@ -39,7 +39,7 @@ const getProjectDetails = (project: Project): ProjectDetail[] => [
 
 const getProjectArticle = async (slug: string) => {
   const articleModule = (await import(
-    `@/lib/data/projects/articles/${slug}.mdx`
+    `@/data/projects/articles/${slug}.mdx`
   )) as ProjectArticleModule
 
   return articleModule.default

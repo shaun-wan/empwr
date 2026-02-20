@@ -12,8 +12,8 @@ import {
   PaginationNext,
   PaginationPrevious,
 } from '@/components/ui/pagination'
+import projectsData from '@/data/projects/projects.json'
 import { usePagination } from '@/hooks/usePagination'
-import projectsData from '@/lib/data/projects/projects.json'
 import { Project } from '@/lib/types'
 
 export default function WorkPage() {

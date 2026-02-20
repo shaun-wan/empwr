@@ -9,7 +9,7 @@ import { AspectRatio } from '@/components/ui/aspect-ratio'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
-import creatorsData from '@/lib/data/creators.json'
+import creatorsData from '@/data/creators.json'
 
 type Creator = {
   name: string
