@@ -13,7 +13,7 @@ export default function Contact() {
   const isMobile = useIsMobile()
 
   return (
-    <section className="mb-24 w-full md:mb-32">
+    <section className="mb-16 w-full md:mb-32">
       <Container>
         <div className="relative overflow-hidden rounded-2xl md:rounded-3xl">
           <Image
