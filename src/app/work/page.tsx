@@ -17,7 +17,7 @@ import projectsData from '@/lib/data/projects.json'
 import { Project } from '@/lib/types'
 
 export default function WorkPage() {
-  const NUMBER_OF_PROJECTS_PER_PAGE = 10
+  const NUMBER_OF_PROJECTS_PER_PAGE = 6
   const projects = projectsData as Project[]
 
   const {
@@ -38,7 +38,7 @@ export default function WorkPage() {
     <>
       <Container>
         <PageHeader title="Work" />
-        <ProjectListing projects={paginatedItems} />
+        <ProjectListing projects={paginatedItems} page={currentPage} />
         {totalPages > 1 && (
           <div className="mt-10 flex justify-center">
             <Pagination>

@@ -22,14 +22,19 @@ const getSpanClassName = (index: number, totalProjects: number) => {
   return 'md:col-span-4'
 }
 
-export default function ProjectListing({ projects }: { projects: Project[] }) {
+export default function ProjectListing({ projects, page }: { projects: Project[]; page: number }) {
   return (
-    <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-8 md:gap-8">
+    <div
+      key={`project-page-${page}`}
+      className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-8 md:gap-8"
+    >
       {projects.map((project, index) => (
         <article
           key={`${project.title}-${index}`}
           className={clsx(
             'group relative col-span-1 overflow-hidden rounded-2xl',
+            'animate-in fade-in slide-in-from-bottom-2 duration-500',
+            'motion-reduce:animate-none',
             getSpanClassName(index, projects.length),
           )}
         >
