@@ -2,65 +2,16 @@
 
 import AutoScroll from 'embla-carousel-auto-scroll'
 import useEmblaCarousel from 'embla-carousel-react'
-import Image from 'next/image'
 import { useRef } from 'react'
 
-import { AspectRatio } from '@/components/ui/aspect-ratio'
+import CreatorCard from '@/components/creators/CreatorCard'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
 import creatorsData from '@/data/creators.json'
-
-type Creator = {
-  name: string
-  categories: string[]
-  image: string
-}
+import { Creator } from '@/lib/types'
 
 const creators = creatorsData as Creator[]
-
-const CreatorCard = ({
-  image,
-  name,
-  categories,
-}: {
-  image: string
-  name: string
-  categories: string[]
-}) => {
-  return (
-    <div className="w-[240px] overflow-hidden rounded-2xl 2xl:w-[280px]">
-      <AspectRatio ratio={12 / 19} className="relative">
-        <Image
-          src={image}
-          alt={`${name} creator card`}
-          fill
-          className="object-cover"
-          sizes="(max-width: 640px) 70vw, (max-width: 1024px) 40vw, 22vw"
-        />
-
-        <div className="from-background/0 via-background/0 to-background/0 absolute inset-0 bg-linear-to-t" />
-
-        <div className="absolute top-4 left-4 z-10">
-          <Typography variant="headlineSm" weight="semibold" className="text-white">
-            {name}
-          </Typography>
-        </div>
-
-        <div className="absolute bottom-4 left-4 z-10 flex flex-wrap gap-2">
-          {categories.slice(0, 2).map((category) => (
-            <span
-              key={`${name}-${category}`}
-              className="rounded-md bg-black/50 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm"
-            >
-              {category}
-            </span>
-          ))}
-        </div>
-      </AspectRatio>
-    </div>
-  )
-}
 
 export default function Creators() {
   const creatorsList = [...creators, ...creators]

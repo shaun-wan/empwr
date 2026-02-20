@@ -1,16 +1,38 @@
 [
-  { "name": "Izzy the Fizzy", "categories": ["Fashion"], "image": "/images/creators/izzy.jpg" },
-  { "name": "Sarah", "categories": ["Beauty", "Lifestyle"], "image": "/images/creators/sarah.jpg" },
-  { "name": "Sofyan K", "categories": ["VFX", "Travel"], "image": "/images/creators/sofyan.jpg" },
   {
+    "slug": "izzy-the-fizzy",
+    "name": "Izzy the Fizzy",
+    "categories": ["Fashion"],
+    "image": "/images/creators/izzy.jpg"
+  },
+  {
+    "slug": "sarah",
+    "name": "Sarah",
+    "categories": ["Beauty", "Lifestyle"],
+    "image": "/images/creators/sarah.jpg"
+  },
+  {
+    "slug": "sofyan-k",
+    "name": "Sofyan K",
+    "categories": ["VFX", "Travel"],
+    "image": "/images/creators/sofyan.jpg"
+  },
+  {
+    "slug": "parvati-putri",
     "name": "Parvati Putri",
     "categories": ["Wellness", "Beauty"],
     "image": "/images/creators/pravati.jpg"
   },
   {
+    "slug": "david-and-the-boys",
     "name": "David and the boys",
     "categories": ["Lifestyle", "Kids"],
     "image": "/images/creators/david.jpg"
   },
-  { "name": "Chewy", "categories": ["Lifestyle", "Dogs"], "image": "/images/creators/chewy.jpg" }
+  {
+    "slug": "chewy",
+    "name": "Chewy",
+    "categories": ["Lifestyle", "Dogs"],
+    "image": "/images/creators/chewy.jpg"
+  }
 ]

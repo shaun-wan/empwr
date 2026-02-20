@@ -1,3 +1,10 @@
+export type Creator = {
+  slug: string
+  name: string
+  categories: string[]
+  image: string
+}
+
 export type Project = {
   title: string
   description: string
