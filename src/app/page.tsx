@@ -1,6 +1,7 @@
 import About from './(landing)/About'
 import Creators from './(landing)/Creators'
 import Hero from './(landing)/Hero'
+import Projects from './(landing)/Projects'
 import Testimonials from './(landing)/Testimonials'
 
 export default function LandingPage() {
@@ -9,6 +10,7 @@ export default function LandingPage() {
       <Hero />
       <About />
       <Creators />
+      <Projects />
       <Testimonials />
     </>
   )
