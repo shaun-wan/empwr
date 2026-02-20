@@ -4,20 +4,13 @@ import MenuIcon from '@/components/icons/MenuIcon'
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import { NAV_LINK_URL } from '@/lib/constants'
 import { X } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import ChatIcon from './icons/ChatIcon'
-
-enum NAV_LINK_URL {
-  HOME = '/',
-  CREATORS = '/creators',
-  WORK = '/work',
-  ABOUT = '/about',
-  CONTACT = '/contact',
-}
 
 const NavLink = ({
   href,
