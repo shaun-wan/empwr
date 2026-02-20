@@ -35,6 +35,7 @@ export default function ProjectListing({ projects }: { projects: Project[] }) {
         >
           <div className="relative h-[300px] w-full md:h-[400px]">
             {/* TODO: add hover transition to video */}
+            {/* TODO: add hover overlay and link to project page */}
             <Image
               src={project.image}
               alt={`${project.title} project cover`}
