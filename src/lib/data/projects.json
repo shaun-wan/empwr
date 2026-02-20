@@ -3,60 +3,110 @@
     "title": "ADIDAS Stella McCartney",
     "description": "Inspiring the next generation about wellness and lifestyle",
     "image": "/images/work/1.png",
-    "slug": "adidas-stella-mccartney"
+    "slug": "adidas-stella-mccartney",
+    "creators": ["EMPWR Studio", "Nadia Lee", "Arif Tan"],
+    "services": ["Brand Strategy", "Creative Direction", "Content Production"],
+    "year": ["2024"],
+    "clients": ["adidas", "Stella McCartney"],
+    "engagement": "75k"
   },
   {
     "title": "AirAsia Konnichiwa",
     "description": "Join Jake and Tessa takes on Osaka.",
     "image": "/images/work/2.png",
-    "slug": "airasia-konnichiwa"
+    "slug": "airasia-konnichiwa",
+    "creators": ["EMPWR Travel Unit", "Jake Lim", "Tessa Ong"],
+    "services": ["Campaign Concept", "Video Production", "Post-Production"],
+    "year": ["2023"],
+    "clients": ["AirAsia"],
+    "engagement": "100k"
   },
   {
     "title": "Julie's Pickleball Face-Off Match",
     "description": "Celebrating bold new biscuit flavors with matches, free coaching, and public play through fitness and fun.",
     "image": "/images/work/3.jpg",
-    "slug": "julies-pickleball-face-off-match"
+    "slug": "julies-pickleball-face-off-match",
+    "creators": ["EMPWR Sports Lab", "Hana Soo", "Ravi Kumar"],
+    "services": ["Event Management", "Experiential Design", "Community Outreach"],
+    "year": ["2025"],
+    "clients": ["Julie's"],
+    "engagement": "50k"
   },
   {
     "title": "MONTIGO",
     "description": "Inspiring the next generation about wellness and lifestyle",
     "image": "/images/work/4.png",
-    "slug": "montigo"
+    "slug": "montigo",
+    "creators": ["EMPWR Brand Collective", "Izzat Faiz", "Mei Kwan"],
+    "services": ["Product Storytelling", "Photography", "Retail Activation"],
+    "year": ["2022"],
+    "clients": ["Montigo"],
+    "engagement": "75k"
   },
   {
     "title": "Heineken Champion Town",
     "description": "Celebrating bold new biscuit flavors with matches, free coaching, and public play through fitness and fun.",
     "image": "/images/work/5.png",
-    "slug": "heineken-champion-town"
+    "slug": "heineken-champion-town",
+    "creators": ["EMPWR Live", "Daniel Ho", "Sofia Ng"],
+    "services": ["Integrated Campaign", "Event Production", "Partnership Management"],
+    "year": ["2024"],
+    "clients": ["Heineken"],
+    "engagement": "100k"
   },
   {
     "title": "Community Event Spotlight",
     "description": "On-ground and digital collaboration to drive event participation.",
     "image": "/images/work/6.png",
-    "slug": "community-event-spotlight"
+    "slug": "community-event-spotlight",
+    "creators": ["EMPWR Community Team", "Aina Rahman"],
+    "services": ["Content Strategy", "Social Management", "Performance Tracking"],
+    "year": ["2021"],
+    "clients": ["City Events Council"],
+    "engagement": "50k"
   },
   {
     "title": "Coca-Cola",
     "description": "Inspiring the next generation about wellness and lifestyle",
     "image": "/images/work/7.jpg",
-    "slug": "coca-cola"
+    "slug": "coca-cola",
+    "creators": ["EMPWR Creative", "Marcus Teo", "Amelia Tan"],
+    "services": ["Creative Campaign", "Motion Graphics", "Media Adaptation"],
+    "year": ["2025"],
+    "clients": ["Coca-Cola"],
+    "engagement": "100k"
   },
   {
     "title": "Adidas",
     "description": "Inspiring the next generation about wellness and lifestyle",
     "image": "/images/work/8.jpg",
-    "slug": "adidas"
+    "slug": "adidas",
+    "creators": ["EMPWR Studio", "Farah Aziz"],
+    "services": ["Campaign Planning", "Art Direction", "Content Localization"],
+    "year": ["2023"],
+    "clients": ["adidas"],
+    "engagement": "75k"
   },
   {
     "title": "Living Off Edge Podcast",
     "description": "Celebrating bold new biscuit flavors with matches, free coaching, and public play through fitness and fun.",
     "image": "/images/work/9.jpg",
-    "slug": "living-off-edge-podcast"
+    "slug": "living-off-edge-podcast",
+    "creators": ["EMPWR Audio Team", "Joel Chan", "Natasha Goh"],
+    "services": ["Podcast Production", "Editorial Planning", "Distribution Strategy"],
+    "year": ["2022"],
+    "clients": ["Living Off Edge Media"],
+    "engagement": "50k"
   },
   {
     "title": "Standard Chartered 5KM Fun Run",
     "description": "Inspiring the next generation about wellness and lifestyle",
     "image": "/images/work/10.jpg",
-    "slug": "standard-chartered-5km-fun-run"
+    "slug": "standard-chartered-5km-fun-run",
+    "creators": ["EMPWR Events", "Kevin Ng", "Sara Low"],
+    "services": ["Race Experience Design", "Operations", "Content Coverage"],
+    "year": ["2024"],
+    "clients": ["Standard Chartered"],
+    "engagement": "100k"
   }
 ]
