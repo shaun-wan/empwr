@@ -8,6 +8,8 @@ import useEmblaCarousel from 'embla-carousel-react'
 import Image from 'next/image'
 import { useCallback, useEffect, useState } from 'react'
 
+const QUOTE_ICON_PADDING_MOBILE = 'w-[50px]'
+
 const TestimonialBlock = ({
   name,
   title,
@@ -18,8 +20,8 @@ const TestimonialBlock = ({
   quote: string
 }) => {
   return (
-    <div className="flex w-full flex-col gap-8 md:flex-row md:items-start md:justify-between">
-      <div className="min-w-[300px] md:pt-1">
+    <div className="flex w-full flex-col md:flex-row md:items-start md:justify-between md:gap-8">
+      <div className="hidden md:block md:min-w-[350px] md:pt-1">
         <Typography variant="headlineSm" weight="medium" className="text-white">
           {name}
         </Typography>
@@ -28,17 +30,36 @@ const TestimonialBlock = ({
         </Typography>
       </div>
 
-      <div className="flex flex-row items-start gap-4">
-        <Typography
-          variant="displayLg"
-          weight="bold"
-          className="text-primary mt-4 md:text-[90px]/[52px]"
-        >
-          &ldquo;
-        </Typography>
-        <Typography variant="headlineMd" className="w-4/5 text-[28px]/[38px] text-white">
-          {quote}
-        </Typography>
+      <div className="flex flex-row items-start md:gap-6">
+        <div className={`flex shrink-0 ${QUOTE_ICON_PADDING_MOBILE}`}>
+          <Typography
+            variant="displayLg"
+            weight="bold"
+            className="text-primary -mt-3.5 text-[60px] md:mt-4 md:text-[90px]/[52px]"
+          >
+            &ldquo;
+          </Typography>
+        </div>
+        <div className="flex-1">
+          <Typography
+            variant="headlineMd"
+            className="w-full text-lg text-white md:w-5/6 md:text-[28px]/[38px]"
+          >
+            {quote}
+          </Typography>
+        </div>
+      </div>
+
+      <div className="flex grow md:hidden">
+        <div className={`${QUOTE_ICON_PADDING_MOBILE}`} />
+        <div className="mt-6">
+          <Typography variant="headlineSm" weight="medium" className="text-lg text-white">
+            {name}
+          </Typography>
+          <Typography variant="bodyLg" className="mt-1 text-sm text-gray-400">
+            {title}
+          </Typography>
+        </div>
       </div>
     </div>
   )
@@ -50,6 +71,7 @@ export default function Testimonials() {
   const [autoplayResetKey, setAutoplayResetKey] = useState(0)
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [Fade()])
 
+  // TODO: Refactor this into a file
   const testimonials = [
     {
       image: '/images/brands/dutch-lady-logo.svg',
@@ -123,7 +145,7 @@ export default function Testimonials() {
   }, [autoplayResetKey, emblaApi])
 
   return (
-    <section className="mb-24 w-full overflow-hidden bg-black py-16 md:mb-32">
+    <section className="mb-24 w-full overflow-hidden md:mb-32">
       <Container>
         <Typography variant="bodyMd" className="mb-4 text-xs text-white/70">
           // TESTIMONIALS
@@ -136,9 +158,9 @@ export default function Testimonials() {
           Authentic Collaborations, Real Results
         </Typography>
 
-        <div className="mt-12 p-7 md:mt-14 md:p-10">
+        <div className="mt-12 py-7 md:mt-14 md:py-10">
           <div className="flex flex-col gap-10 md:gap-12">
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-8">
               {testimonials.map((testimonial, index) => (
                 <div key={`${testimonial.brand}-tab`} className="relative">
                   {index !== selectedIndex && (
@@ -174,8 +196,9 @@ export default function Testimonials() {
               </div>
             </div>
 
-            <div className="flex items-center justify-between gap-6">
-              <div className="bg-primary/25 h-1.5 w-[170px] overflow-hidden rounded-full">
+            <div className="flex items-center">
+              <div className={`${QUOTE_ICON_PADDING_MOBILE} md:hidden`} />
+              <div className="bg-primary/25 h-1.5 w-2/3 overflow-hidden rounded-full md:w-[170px] xl:w-[220px]">
                 <div
                   className="bg-primary h-full rounded-full transition-[width] duration-200 ease-out"
                   style={{ width: `${scrollProgress}%` }}
