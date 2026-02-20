@@ -38,7 +38,7 @@ const CreatorCard = ({
   categories: string[]
 }) => {
   return (
-    <div className="overflow-hidden rounded-2xl">
+    <div className="w-[240px] overflow-hidden rounded-2xl 2xl:w-[280px]">
       <AspectRatio ratio={12 / 19} className="relative">
         <Image
           src={image}
@@ -112,10 +112,7 @@ export default function Creators() {
         >
           <div className="-ml-4 flex">
             {creatorsList.map((creator, index) => (
-              <div
-                key={`${creator.name}-${index}`}
-                className="w-[220px] shrink-0 pl-6 2xl:w-[280px] 2xl:pl-10"
-              >
+              <div key={`${creator.name}-${index}`} className="shrink-0 pl-10 2xl:pl-12">
                 <CreatorCard {...creator} />
               </div>
             ))}
