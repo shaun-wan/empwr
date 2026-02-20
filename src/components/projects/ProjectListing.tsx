@@ -1,7 +1,9 @@
+import { Button } from '@/components/ui/button'
 import Typography from '@/components/ui/typography'
 import { Project } from '@/lib/types'
 import clsx from 'clsx'
 import Image from 'next/image'
+import Link from 'next/link'
 
 const ROW_PATTERNS = [
   [5, 3],
@@ -32,7 +34,7 @@ export default function ProjectListing({ projects, page }: { projects: Project[]
         <article
           key={`${project.title}-${index}`}
           className={clsx(
-            'group relative col-span-1 overflow-hidden rounded-2xl',
+            'group relative col-span-1 overflow-hidden rounded-xl transition-[border-radius] duration-300 ease-out hover:rounded-[40px]',
             'animate-in fade-in slide-in-from-bottom-2 duration-500',
             'motion-reduce:animate-none',
             getSpanClassName(index, projects.length),
@@ -50,7 +52,7 @@ export default function ProjectListing({ projects, page }: { projects: Project[]
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/0 to-transparent" />
 
-            <div className="absolute right-4 bottom-4 left-4 z-10">
+            <div className="absolute right-4 bottom-4 left-4 z-10 pr-36">
               <Typography variant="headlineSm" weight="semibold" className="text-white">
                 {project.title}
               </Typography>
@@ -58,6 +60,17 @@ export default function ProjectListing({ projects, page }: { projects: Project[]
                 {project.description}
               </Typography>
             </div>
+
+            <Link href={`/work/${project.slug}`}>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                className="absolute right-4 bottom-4 z-20 translate-y-2 border-white/80 bg-black/10 text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100"
+              >
+                View case study
+              </Button>
+            </Link>
           </div>
         </article>
       ))}

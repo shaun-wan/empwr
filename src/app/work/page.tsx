@@ -17,7 +17,7 @@ import projectsData from '@/lib/data/projects.json'
 import { Project } from '@/lib/types'
 
 export default function WorkPage() {
-  const NUMBER_OF_PROJECTS_PER_PAGE = 6
+  const NUMBER_OF_PROJECTS_PER_PAGE = 10
   const projects = projectsData as Project[]
 
   const {
