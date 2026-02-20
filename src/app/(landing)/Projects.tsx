@@ -6,7 +6,7 @@ import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
 import { useIsMobile } from '@/hooks/useBreakpoints'
 import { NAV_LINK_URL } from '@/lib/constants'
-import projectsData from '@/lib/data/projects.json'
+import projectsData from '@/lib/data/projects/projects.json'
 import { Project } from '@/lib/types'
 import Link from 'next/link'
 
@@ -25,7 +25,7 @@ export default function Projects() {
           Latest Collaborations
         </Typography>
 
-        <ProjectListing projects={projects.slice(0, isMobile ? 3 : 6)} />
+        <ProjectListing projects={projects.slice(0, isMobile ? 3 : 6)} page={1} />
 
         <div className="mt-12 flex justify-center">
           <Link href={NAV_LINK_URL.WORK}>

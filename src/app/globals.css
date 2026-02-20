@@ -164,3 +164,13 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer components {
+  .work-article h2 {
+    @apply mt-8 text-2xl font-semibold first:mt-0;
+  }
+
+  .work-article p {
+    @apply mt-3 text-base/7 text-white;
+  }
+}

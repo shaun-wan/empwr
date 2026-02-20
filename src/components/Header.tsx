@@ -23,15 +23,17 @@ const NavLink = ({
   pathname: string
   handleCloseMenu?: () => void
 }) => {
+  const isActive = pathname.startsWith(href)
+
   return (
     <Link
       href={href}
       className={`flex items-center gap-2 px-4 py-3 transition-colors ${
-        pathname === href ? 'text-primary md:border-primary md:border-b-2' : 'hover:text-primary'
+        isActive ? 'text-primary md:border-primary md:border-b-2' : 'hover:text-primary'
       }`}
       onClick={handleCloseMenu}
     >
-      {pathname === href && <Image src="/icons/icon.svg" alt="empwr icon" width={24} height={24} />}
+      {isActive && <Image src="/icons/icon.svg" alt="empwr icon" width={24} height={24} />}
       {children}
     </Link>
   )
