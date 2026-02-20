@@ -3,6 +3,13 @@ export type Creator = {
   name: string
   categories: string[]
   image: string
+  bio?: string[]
+  socials?: {
+    platform: string
+    handle: string
+    audience: string
+  }[]
+  collaborations?: string[]
 }
 
 export type Project = {

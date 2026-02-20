@@ -2,37 +2,185 @@
   {
     "slug": "izzy-the-fizzy",
     "name": "Izzy the Fizzy",
-    "categories": ["Fashion"],
-    "image": "/images/creators/izzy.jpg"
+    "categories": ["Lifestyle", "Entertainment"],
+    "image": "/images/creators/izzy.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "izzythefizzy",
+        "audience": "510,200 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "izzythefizzy",
+        "audience": "510,200 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "izzythefizzy",
+        "audience": "11,039 subscribers"
+      }
+    ],
+    "bio": [
+      "Meet Izzy the Fizzy, KL's favorite Gen Z chaos agent. Born and raised in the heart of Kuala Lumpur, Izzy blends high-energy lifestyle content with a sharp, self-deprecating wit that feels like a FaceTime call with your best friend.",
+      "Whether she's failing a viral kitchen hack or hitting seamless dance transitions in the middle of a crowded mall, she leans into the \"fizzy\" energy that defines her brand. From relatable \"main character\" struggles to rhythmic vibes, Izzy proves you can be iconic and a little bit awkward all at once."
+    ],
+    "collaborations": [
+      "heineken-champion-town",
+      "adidas-stella-mccartney",
+      "living-off-edge-podcast"
+    ]
   },
   {
     "slug": "sarah",
     "name": "Sarah",
     "categories": ["Beauty", "Lifestyle"],
-    "image": "/images/creators/sarah.jpg"
+    "image": "/images/creators/sarah.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "sarahdaily",
+        "audience": "384,100 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "sarahdaily",
+        "audience": "421,900 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "sarahdaily",
+        "audience": "92,400 subscribers"
+      }
+    ],
+    "bio": [
+      "Sarah is a beauty-first storyteller known for polished tutorials, honest product breakdowns, and daily lifestyle edits that stay practical for real routines.",
+      "Her content bridges high-end looks with everyday wearability, making her a go-to voice for brands looking to connect with young, trend-aware audiences."
+    ],
+    "collaborations": ["adidas", "coca-cola", "montigo"]
   },
   {
     "slug": "sofyan-k",
     "name": "Sofyan K",
     "categories": ["VFX", "Travel"],
-    "image": "/images/creators/sofyan.jpg"
+    "image": "/images/creators/sofyan.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "sofyanframes",
+        "audience": "267,800 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "sofyanframes",
+        "audience": "639,500 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "sofyanframes",
+        "audience": "158,200 subscribers"
+      }
+    ],
+    "bio": [
+      "Sofyan K creates cinematic travel stories powered by practical VFX tricks, turning everyday city scenes into scroll-stopping moments.",
+      "From transition-heavy reels to destination mini-docs, his work blends technical precision with a playful visual signature."
+    ],
+    "collaborations": [
+      "airasia-konnichiwa",
+      "heineken-champion-town",
+      "standard-chartered-5km-fun-run"
+    ]
   },
   {
     "slug": "parvati-putri",
     "name": "Parvati Putri",
     "categories": ["Wellness", "Beauty"],
-    "image": "/images/creators/pravati.jpg"
+    "image": "/images/creators/pravati.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "parvatiputri",
+        "audience": "312,700 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "parvatiputri",
+        "audience": "289,400 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "parvatiputri",
+        "audience": "47,600 subscribers"
+      }
+    ],
+    "bio": [
+      "Parvati Putri focuses on wellness-forward beauty content, sharing routines that combine skincare education, mindfulness, and healthy habits.",
+      "Her warm, calming presentation makes her a strong fit for long-term partnerships centered on confidence, care, and consistency."
+    ],
+    "collaborations": [
+      "adidas-stella-mccartney",
+      "julies-pickleball-face-off-match",
+      "community-event-spotlight"
+    ]
   },
   {
     "slug": "david-and-the-boys",
     "name": "David and the boys",
     "categories": ["Lifestyle", "Kids"],
-    "image": "/images/creators/david.jpg"
+    "image": "/images/creators/david.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "davidandtheboys",
+        "audience": "228,900 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "davidandtheboys",
+        "audience": "515,300 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "davidandtheboys",
+        "audience": "133,000 subscribers"
+      }
+    ],
+    "bio": [
+      "David and the boys are known for family-first lifestyle content, balancing humor, parenting moments, and relatable day-to-day chaos.",
+      "Their audience follows for authentic storytelling and brand collaborations that feel naturally integrated into real family routines."
+    ],
+    "collaborations": [
+      "community-event-spotlight",
+      "standard-chartered-5km-fun-run",
+      "living-off-edge-podcast"
+    ]
   },
   {
     "slug": "chewy",
     "name": "Chewy",
     "categories": ["Lifestyle", "Dogs"],
-    "image": "/images/creators/chewy.jpg"
+    "image": "/images/creators/chewy.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "chewythegoodboy",
+        "audience": "198,600 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "chewythegoodboy",
+        "audience": "742,100 followers"
+      },
+      {
+        "platform": "youtube",
+        "handle": "chewythegoodboy",
+        "audience": "61,500 subscribers"
+      }
+    ],
+    "bio": [
+      "Chewy is a lifestyle pet creator with a loyal audience drawn to playful skits, training wins, and wholesome home adventures.",
+      "With high shareability and strong community engagement, Chewy's content performs especially well for pet-friendly and family-oriented campaigns."
+    ],
+    "collaborations": ["montigo", "adidas", "coca-cola"]
   }
 ]

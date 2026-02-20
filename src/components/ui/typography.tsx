@@ -36,19 +36,19 @@ const textStyles = cva('', {
 
       headlineLg: 'text-[32px]/[40px] md:text-[32px]/[40px] font-normal',
       headlineMd: 'text-[28px]/[36px] md:text-[28px]/[36px] font-normal',
-      headlineSm: 'text-2xl md:text-2xl font-normal',
+      headlineSm: 'text-2xl md:text-2xl font-normal', // 24px
 
       titleLg: 'text-[22px]/[28px] md:text-[22px]/[28px] font-normal tracking-normal',
-      titleMd: 'text-base md:text-base font-medium tracking-normal',
-      titleSm: 'text-sm md:text-sm font-medium tracking-normal',
+      titleMd: 'text-base md:text-base font-medium tracking-normal', // 16px
+      titleSm: 'text-sm md:text-sm font-medium tracking-normal', // 14px
 
-      labelLg: 'text-sm md:text-sm font-medium tracking-normal',
-      labelMd: 'text-xs md:text-xs font-medium tracking-normal',
-      labelSm: 'text-[11px]/4 md:text-[11px]/4 font-medium tracking-normal',
+      labelLg: 'text-sm md:text-sm font-medium tracking-normal', // 14px
+      labelMd: 'text-xs md:text-xs font-medium tracking-normal', // 12px
+      labelSm: 'text-[11px]/4 md:text-[11px]/4 font-medium tracking-normal', // 10px
 
-      bodyLg: 'text-base md:text-base font-normal tracking-normal',
-      bodyMd: 'text-sm md:text-sm font-normal tracking-normal',
-      bodySm: 'text-xs md:text-xs font-normal tracking-normal',
+      bodyLg: 'text-base md:text-base font-normal tracking-normal', // 16px
+      bodyMd: 'text-sm md:text-sm font-normal tracking-normal', // 14px
+      bodySm: 'text-xs md:text-xs font-normal tracking-normal', // 12px
     },
     weight: {
       regular: 'font-normal',
