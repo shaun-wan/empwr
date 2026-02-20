@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
 
+import ProjectCard from '@/components/projects/ProjectCard'
 import { AspectRatio } from '@/components/ui/aspect-ratio'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
@@ -117,19 +118,7 @@ export default async function CreatorProfilePage({
                 key={`${project.slug}-${index}`}
                 className="group overflow-hidden rounded-2xl bg-white/5"
               >
-                <div className="relative aspect-4/3">
-                  <Image
-                    src={project.image}
-                    alt={`${project.title} collaboration`}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                    sizes="(max-width: 768px) 90vw, 33vw"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
-                  <p className="absolute right-4 bottom-4 left-4 text-3xl font-medium text-white">
-                    {project.title}
-                  </p>
-                </div>
+                <ProjectCard project={project} className="md:h-[280px]" />
               </article>
             ))}
           </div>
