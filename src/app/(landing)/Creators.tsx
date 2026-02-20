@@ -10,6 +10,7 @@ import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
 import creatorsData from '@/data/creators.json'
 import { Creator } from '@/lib/types'
+import Link from 'next/link'
 
 const creators = creatorsData as Creator[]
 
@@ -55,7 +56,7 @@ export default function Creators() {
           <div className="-ml-4 flex">
             {creatorsList.map((creator, index) => (
               <div key={`${creator.name}-${index}`} className="shrink-0 pl-10 2xl:pl-12">
-                <CreatorCard {...creator} />
+                <CreatorCard {...creator} className="w-[240px] 2xl:w-[280px]" />
               </div>
             ))}
           </div>
@@ -64,7 +65,9 @@ export default function Creators() {
 
       <Container>
         <div className="mt-12 flex justify-center">
-          <Button size="md">View all creators</Button>
+          <Link href="/creators">
+            <Button size="md">View all creators</Button>
+          </Link>
         </div>
       </Container>
     </section>

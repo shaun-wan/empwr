@@ -6,11 +6,29 @@ import { AspectRatio } from '@/components/ui/aspect-ratio'
 import { Button } from '@/components/ui/button'
 import Typography from '@/components/ui/typography'
 import { Creator } from '@/lib/types'
+import { cn } from '@/lib/utils'
 import Link from 'next/link'
 
-export default function CreatorCard({ slug, image, name, categories }: Creator) {
+type CreatorCardProps = Creator & {
+  className?: string
+  hideCategoriesOnMobile?: boolean
+}
+
+export default function CreatorCard({
+  slug,
+  image,
+  name,
+  categories,
+  className,
+  hideCategoriesOnMobile = false,
+}: CreatorCardProps) {
   return (
-    <div className="group w-[240px] overflow-hidden rounded-2xl transition-[border-radius] duration-300 hover:rounded-[40px] 2xl:w-[280px]">
+    <div
+      className={cn(
+        'group overflow-hidden rounded-2xl transition-[border-radius] duration-300 hover:rounded-[40px]',
+        className,
+      )}
+    >
       <AspectRatio ratio={12 / 19} className="relative">
         <Image
           src={image}
@@ -29,7 +47,12 @@ export default function CreatorCard({ slug, image, name, categories }: Creator) 
           </Typography>
         </div>
 
-        <div className="absolute bottom-4 left-4 z-10 flex flex-wrap gap-2 transition-opacity duration-300 group-hover:opacity-0">
+        <div
+          className={cn(
+            'absolute bottom-4 left-4 z-10 flex flex-wrap gap-2 transition-opacity duration-300 group-hover:opacity-0',
+            hideCategoriesOnMobile && 'hidden md:flex',
+          )}
+        >
           {categories.slice(0, 2).map((category) => (
             <span
               key={`${name}-${category}`}
@@ -40,7 +63,11 @@ export default function CreatorCard({ slug, image, name, categories }: Creator) 
           ))}
         </div>
 
-        <div className="absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+        <Link href={`/creators/${slug}`} className="absolute inset-0 z-20 md:hidden">
+          <span className="sr-only">View {name} profile</span>
+        </Link>
+
+        <div className="absolute inset-0 z-20 hidden items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:flex">
           <Link href={`/creators/${slug}`}>
             <Button
               variant="outline"
