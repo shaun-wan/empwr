@@ -11,6 +11,14 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import ChatIcon from './icons/ChatIcon'
 
+enum NAV_LINK_URL {
+  HOME = '/',
+  CREATORS = '/creators',
+  WORK = '/work',
+  ABOUT = '/about',
+  CONTACT = '/contact',
+}
+
 const NavLink = ({
   href,
   children,
@@ -74,7 +82,7 @@ export default function Header() {
           <header className="h-[88px] w-full bg-transparent text-white md:h-[134px]">
             <div className="mx-auto flex h-full items-center justify-between">
               <div className="shrink-0">
-                <Link href="/">
+                <Link href={NAV_LINK_URL.HOME}>
                   {/* TODO: change logo dimension/asset */}
                   <Image
                     src="/images/logo-orange.svg"
@@ -88,15 +96,15 @@ export default function Header() {
 
               {/* Desktop Navigation */}
               <nav className="hidden flex-row items-center gap-8 md:flex">
-                <NavLink href="/creators" pathname={pathname}>
+                <NavLink href={NAV_LINK_URL.CREATORS} pathname={pathname}>
                   <Typography variant="titleSm">Creators</Typography>
                 </NavLink>
 
-                <NavLink href="/work" pathname={pathname}>
+                <NavLink href={NAV_LINK_URL.WORK} pathname={pathname}>
                   <Typography variant="titleSm">Work</Typography>
                 </NavLink>
 
-                <NavLink href="/about" pathname={pathname}>
+                <NavLink href={NAV_LINK_URL.ABOUT} pathname={pathname}>
                   <Typography variant="titleSm">About</Typography>
                 </NavLink>
               </nav>
@@ -104,13 +112,13 @@ export default function Header() {
               {/* Desktop CTA Button */}
               <div className="hidden shrink-0 items-center justify-end md:flex md:min-w-[192px]">
                 <Button size="sm" asChild>
-                  <Link href="/contact">Get in touch</Link>
+                  <Link href={NAV_LINK_URL.CONTACT}>Get in touch</Link>
                 </Button>
               </div>
 
               {/* Mobile Hamburger Menu Button */}
               <div className="flex flex-row items-center gap-6 md:hidden">
-                <Link href="/contact">
+                <Link href={NAV_LINK_URL.CONTACT}>
                   <ChatIcon className="size-6 fill-orange-100" />
                 </Link>
                 <Button
@@ -149,19 +157,27 @@ export default function Header() {
 
           {/* Centered Navigation */}
           <nav className="flex flex-1 flex-col items-center justify-center gap-8 px-6">
-            <NavLink href="/" pathname={pathname} handleCloseMenu={handleCloseMenu}>
+            <NavLink href={NAV_LINK_URL.HOME} pathname={pathname} handleCloseMenu={handleCloseMenu}>
               <Typography variant="headlineLg">Home</Typography>
             </NavLink>
 
-            <NavLink href="/creators" pathname={pathname} handleCloseMenu={handleCloseMenu}>
+            <NavLink
+              href={NAV_LINK_URL.CREATORS}
+              pathname={pathname}
+              handleCloseMenu={handleCloseMenu}
+            >
               <Typography variant="headlineLg">Creators</Typography>
             </NavLink>
 
-            <NavLink href="/work" pathname={pathname} handleCloseMenu={handleCloseMenu}>
+            <NavLink href={NAV_LINK_URL.WORK} pathname={pathname} handleCloseMenu={handleCloseMenu}>
               <Typography variant="headlineLg">Work</Typography>
             </NavLink>
 
-            <NavLink href="/about" pathname={pathname} handleCloseMenu={handleCloseMenu}>
+            <NavLink
+              href={NAV_LINK_URL.ABOUT}
+              pathname={pathname}
+              handleCloseMenu={handleCloseMenu}
+            >
               <Typography variant="headlineLg">About</Typography>
             </NavLink>
           </nav>
