@@ -1,3 +1,15 @@
+export type ContactFormData = {
+  firstName: string
+  lastName: string
+  email: string
+  mobileNumber: string
+  socials?: string
+  company?: string
+  enquiry: string
+}
+
+export type ContactFormPayload = { enquiryType: 'creator' | 'brand' } & ContactFormData
+
 export type Creator = {
   slug: string
   name: string
