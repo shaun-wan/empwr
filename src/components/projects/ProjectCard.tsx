@@ -13,7 +13,7 @@ export default function ProjectCard({
   className?: string
 }) {
   return (
-    <div className={cn('relative flex h-[300px] w-full gap-x-10 md:h-[400px]', className)}>
+    <div className={cn('group relative flex h-[300px] w-full gap-x-10 md:h-[400px]', className)}>
       {/* TODO: add hover transition to video */}
       <Image
         src={project.image}
@@ -24,7 +24,7 @@ export default function ProjectCard({
       />
       <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/0 to-transparent" />
 
-      <div className="absolute right-4 bottom-4 left-4 z-10 pr-36">
+      <div className="absolute right-4 bottom-4 left-4 z-10 md:pr-36">
         <Typography variant="headlineSm" weight="semibold" className="text-white">
           {project.title}
         </Typography>
@@ -33,7 +33,11 @@ export default function ProjectCard({
         </Typography>
       </div>
 
-      <Link href={`/work/${project.slug}`}>
+      <Link href={`/work/${project.slug}`} className="absolute inset-0 z-20 md:hidden">
+        <span className="sr-only">View {project.title} case study</span>
+      </Link>
+
+      <Link href={`/work/${project.slug}`} className="hidden md:block">
         <Button
           type="button"
           variant="outline"
