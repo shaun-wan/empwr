@@ -15,8 +15,8 @@ export default function AboutPage() {
       <Believes />
       <Container>
         <Team />
+        <Contact />
       </Container>
-      <Contact />
     </>
   )
 }
