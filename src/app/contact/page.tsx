@@ -11,6 +11,7 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group'
 import { Textarea } from '@/components/ui/textarea'
 import Typography from '@/components/ui/typography'
 import { ContactFormData } from '@/lib/types'
+import Success from './Success'
 
 const ENQUIRY_TYPE = {
   CREATOR: 'creator',
@@ -39,7 +40,7 @@ export default function ContactPage() {
   const [errors, setErrors] = useState<ContactFormErrors>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
-  const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isSuccess, setIsSuccess] = useState(false)
 
   const isCreator = enquiryType === ENQUIRY_TYPE.CREATOR
 
@@ -88,7 +89,7 @@ export default function ContactPage() {
   const handleSubmit = async (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault()
     setSubmitError(null)
-    setIsSubmitted(false)
+    setIsSuccess(false)
 
     if (!validateForm()) {
       return
@@ -117,12 +118,16 @@ export default function ContactPage() {
 
       setFormData(INITIAL_FORM_DATA)
       setErrors({})
-      setIsSubmitted(true)
+      setIsSuccess(true)
     } catch {
       setSubmitError('Failed to submit enquiry form. Please try again later.')
     } finally {
       setIsSubmitting(false)
     }
+  }
+
+  if (isSuccess) {
+    return <Success />
   }
 
   return (
@@ -254,7 +259,7 @@ export default function ContactPage() {
             .
           </Typography>
 
-          {isSubmitted && (
+          {isSuccess && (
             <Typography variant="bodyMd" className="text-primary">
               Your enquiry was submitted successfully.
             </Typography>
