@@ -23,7 +23,10 @@ const NavLink = ({
   pathname: string
   handleCloseMenu?: () => void
 }) => {
-  const isActive = pathname.startsWith(href)
+  const isActive =
+    pathname === NAV_LINK_URL.HOME
+      ? href === NAV_LINK_URL.HOME
+      : pathname.startsWith(href) && href !== NAV_LINK_URL.HOME
 
   return (
     <Link
