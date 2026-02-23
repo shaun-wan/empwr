@@ -36,7 +36,7 @@ export default function Creators() {
   )
 
   return (
-    <section className="mb-24 w-full overflow-hidden md:mb-32">
+    <section className="relative mb-24 w-full overflow-hidden pt-10 md:mb-32">
       <Container>
         <Typography variant="bodyMd" className="mb-4 text-xs">
           // OUR CREATORS
@@ -46,7 +46,7 @@ export default function Creators() {
         </Typography>
       </Container>
 
-      <div className="mt-8" aria-label="Creators marquee carousel">
+      <div className="mt-16 md:mt-8" aria-label="Creators marquee carousel">
         <div
           ref={emblaRef}
           className="overflow-hidden"
