@@ -67,10 +67,7 @@ export default function Footer() {
                     </Link>
                   </Typography>
                   <Typography variant="titleMd">
-                    <Link
-                      href="/terms-of-use"
-                      className="hover:text-primary text-white transition-colors"
-                    >
+                    <Link href="/terms" className="hover:text-primary text-white transition-colors">
                       Terms of Use
                     </Link>
                   </Typography>
@@ -174,7 +171,7 @@ export default function Footer() {
                 <Link href="/privacy-policy" className="text-gray-300">
                   <Typography variant="bodyLg">Privacy Policy</Typography>
                 </Link>
-                <Link href="/terms-of-use" className="text-gray-300">
+                <Link href="/terms" className="text-gray-300">
                   <Typography variant="bodyLg">Terms of Use</Typography>
                 </Link>
               </div>
