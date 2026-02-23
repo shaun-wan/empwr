@@ -83,17 +83,16 @@ export default function Testimonials() {
 
   const testimonials = testimonialsData as Testimonial[]
 
-  const onScroll = useCallback((api: ReturnType<typeof useEmblaCarousel>[1]) => {
-    if (!api) return
-
-    const progress = Math.max(0, Math.min(1, api.scrollProgress()))
-    setScrollProgress(progress * 100)
-  }, [])
-
-  const onSelect = useCallback((api: ReturnType<typeof useEmblaCarousel>[1]) => {
-    if (!api) return
-    setSelectedIndex(api.selectedScrollSnap())
-  }, [])
+  const onSelect = useCallback(
+    (api: ReturnType<typeof useEmblaCarousel>[1]) => {
+      if (!api) return
+      const currentIndex = api.selectedScrollSnap()
+      setSelectedIndex(currentIndex)
+      const progress = currentIndex / (testimonials.length - 1)
+      setScrollProgress(progress * 100)
+    },
+    [testimonials],
+  )
 
   const onTabClick = useCallback(
     (index: number) => {
@@ -107,20 +106,15 @@ export default function Testimonials() {
   useEffect(() => {
     if (!emblaApi) return
 
-    onScroll(emblaApi)
     onSelect(emblaApi)
-    emblaApi.on('scroll', onScroll)
-    emblaApi.on('reInit', onScroll)
     emblaApi.on('select', onSelect)
     emblaApi.on('reInit', onSelect)
 
     return () => {
-      emblaApi.off('scroll', onScroll)
-      emblaApi.off('reInit', onScroll)
       emblaApi.off('select', onSelect)
       emblaApi.off('reInit', onSelect)
     }
-  }, [emblaApi, onScroll, onSelect])
+  }, [emblaApi, onSelect])
 
   useEffect(() => {
     if (!emblaApi) return
