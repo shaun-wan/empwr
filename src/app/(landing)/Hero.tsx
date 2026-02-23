@@ -17,23 +17,23 @@ export default function Hero() {
           <source src="/hero.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
-      </div>
 
-      {/* Overlay */}
-      <div className="bg-background/25 pointer-events-none absolute inset-0 h-[90vh]" />
+        {/* Overlay */}
+        <div className="bg-background/25 pointer-events-none absolute inset-0 h-screen" />
 
-      <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
-        <Typography variant="displayLg" weight="semibold" className="text-[38px] text-white">
-          The Creator-led
-          <br />
-          Social Company
-        </Typography>
-      </div>
+        <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
+          <Typography variant="displayLg" weight="semibold" className="text-[38px] text-white">
+            The Creator-led
+            <br />
+            Social Company
+          </Typography>
+        </div>
 
-      <div className="absolute inset-x-0 bottom-28 hidden justify-center px-6 text-center md:flex">
-        <Typography variant="bodyMd" className="font-semibold text-white">
-          Scroll to continue
-        </Typography>
+        <div className="absolute inset-x-0 bottom-10 hidden justify-center px-6 text-center md:flex">
+          <Typography variant="bodyMd" className="font-semibold text-white">
+            Scroll to continue
+          </Typography>
+        </div>
       </div>
     </section>
   )
