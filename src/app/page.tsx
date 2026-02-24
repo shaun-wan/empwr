@@ -4,6 +4,7 @@ import About from './(landing)/About'
 import Creators from './(landing)/Creators'
 import Hero from './(landing)/Hero'
 import Projects from './(landing)/Projects'
+import Services from './(landing)/Services'
 import Testimonials from './(landing)/Testimonials'
 
 export default function LandingPage() {
@@ -35,6 +36,7 @@ export default function LandingPage() {
         <Creators />
       </div>
       <Projects />
+      <Services />
       <Testimonials />
       <Container>
         <Contact />
