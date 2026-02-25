@@ -1,7 +1,9 @@
 import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import { NAV_LINK_URL } from '@/lib/constants'
 import Image from 'next/image'
+import Link from 'next/link'
 
 export default function About() {
   return (
@@ -38,7 +40,9 @@ export default function About() {
             economy
           </Typography>
           <div className="mt-6 flex flex-col items-center justify-center md:mt-16">
-            <Button size="md">Our Story</Button>
+            <Link href={NAV_LINK_URL.ABOUT}>
+              <Button size="md">Our Story</Button>
+            </Link>
           </div>
         </div>
       </Container>
