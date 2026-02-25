@@ -116,6 +116,7 @@ export default function Services() {
                   height={439}
                   sizes="(max-width: 768px) 100vw, 100vw"
                   className="mt-6 h-[439px] rounded-[12px]"
+                  loading="lazy"
                 />
               </div>
             )
@@ -168,7 +169,7 @@ export default function Services() {
                     <div
                       className={cn(
                         'relative h-full w-full transition-opacity duration-700 ease-in',
-                        isActive ? 'opacity-100 delay-100' : 'opacity-0 delay-0',
+                        isActive ? 'opacity-100' : 'opacity-0',
                       )}
                     >
                       <Image
