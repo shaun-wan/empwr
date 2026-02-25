@@ -6,7 +6,7 @@ import Link from 'next/link'
 export default function PrivacyPolicyPage() {
   return (
     <Container>
-      <section className="pb-20 md:mx-24 md:pb-28 xl:mx-64">
+      <section className="flex justify-center pb-20 md:mx-24 md:pb-28 xl:mx-64">
         <div className="max-w-[760px]">
           <PageHeader title="Privacy Policy" />
 

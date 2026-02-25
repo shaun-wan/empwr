@@ -6,7 +6,7 @@ import Link from 'next/link'
 export default function TermsPage() {
   return (
     <Container>
-      <section className="pb-20 md:mx-24 md:pb-28 xl:mx-64">
+      <section className="flex justify-center pb-20 md:mx-24 md:pb-28 xl:mx-64">
         <div className="max-w-[760px]">
           <PageHeader title="Terms of Use" />
 
@@ -15,13 +15,12 @@ export default function TermsPage() {
           </Typography>
 
           <Typography variant="bodyMd" className="mt-10 text-gray-300">
-            The terms and conditions in this Agreement govern your access to and use of the
-            services provided by Empwr Global Sdn. Bhd. (MyCoID / Company No.
-            1296651-U) of Common Ground, Java One, G.016, Java One, The Square, 72A, Jln Profesor
-            Diraja Ungku Aziz, Seksyen 13, 46200 Petaling Jaya, Selangor (&quot;Our&quot;,
-            &quot;Us&quot;, or &quot;We&quot;), in Malaysia and any other part of the world in
-            jurisdictions where this website, online commerce platforms, tools or mobile
-            applications are made available.
+            The terms and conditions in this Agreement govern your access to and use of the services
+            provided by Empwr Global Sdn. Bhd. (MyCoID / Company No. 1296651-U) of Common Ground,
+            Java One, G.016, Java One, The Square, 72A, Jln Profesor Diraja Ungku Aziz, Seksyen 13,
+            46200 Petaling Jaya, Selangor (&quot;Our&quot;, &quot;Us&quot;, or &quot;We&quot;), in
+            Malaysia and any other part of the world in jurisdictions where this website, online
+            commerce platforms, tools or mobile applications are made available.
           </Typography>
 
           <Typography variant="bodyMd" className="mt-6 text-gray-300">
@@ -53,7 +52,9 @@ export default function TermsPage() {
                   </Typography>
                 </li>
                 <li className="mt-1">
-                  <Typography variant="bodyMd">To support our business by feedback you send to us.</Typography>
+                  <Typography variant="bodyMd">
+                    To support our business by feedback you send to us.
+                  </Typography>
                 </li>
                 <li className="mt-1">
                   <Typography variant="bodyMd">
@@ -70,8 +71,8 @@ export default function TermsPage() {
               <Typography variant="bodyMd" className="mt-3 text-gray-300">
                 License: Subject to these terms, we grant you a non-transferable, non-exclusive,
                 revocable, limited license to use and access the Site strictly for your own
-                personal, non-commercial use. Unauthorized access and use of the Site or the
-                Content is a breach of these terms and may be a violation of law.
+                personal, non-commercial use. Unauthorized access and use of the Site or the Content
+                is a breach of these terms and may be a violation of law.
               </Typography>
               <Typography variant="bodyMd" className="mt-3 text-gray-300">
                 Site Content: Unless specified otherwise in the terms, all materials, files, videos
@@ -162,8 +163,8 @@ export default function TermsPage() {
                 Copyright and Trademark Information
               </Typography>
               <Typography variant="bodyMd" className="mt-3 text-gray-300">
-                All Empwr Global Sdn. Bhd. trademarks, logos and content are owned by Empwr. Any
-                use of these marks or content without prior written consent is prohibited.
+                All Empwr Global Sdn. Bhd. trademarks, logos and content are owned by Empwr. Any use
+                of these marks or content without prior written consent is prohibited.
               </Typography>
             </div>
 
