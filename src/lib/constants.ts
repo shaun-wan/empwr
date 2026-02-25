@@ -1,3 +1,5 @@
+export const CONTAINER_PADDING_CLASS = 'px-6 md:px-16 2xl:px-2'
+
 export const SOCIAL_MEDIA_LINKS = {
   linkedin: 'https://www.linkedin.com/',
   instagram: 'https://www.instagram.com/',

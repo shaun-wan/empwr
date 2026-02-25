@@ -2,6 +2,8 @@
 
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
+import { useIsMobile } from '@/hooks/useBreakpoints'
+import { CONTAINER_PADDING_CLASS } from '@/lib/constants'
 import { cn } from '@/lib/utils'
 import Image from 'next/image'
 import { useEffect, useRef, useState } from 'react'
@@ -39,9 +41,23 @@ const services: Service[] = [
   },
 ]
 
+function SectionHeading() {
+  return (
+    <>
+      <Typography variant="bodyMd" className="mb-4 text-xs">
+        // OUR SERVICES
+      </Typography>
+      <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
+        Here&apos;s how empwr creates impact
+      </Typography>
+    </>
+  )
+}
+
 export default function Services() {
   const [activeIndex, setActiveIndex] = useState(0)
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null)
+  const isMobile = useIsMobile()
 
   const resetTimer = () => {
     if (timerRef.current) clearInterval(timerRef.current)
@@ -63,15 +79,56 @@ export default function Services() {
     resetTimer()
   }
 
+  if (isMobile) {
+    return (
+      <section className="mb-24 w-full md:mb-32">
+        <Container>
+          <SectionHeading />
+        </Container>
+
+        <div
+          className={cn(
+            CONTAINER_PADDING_CLASS,
+            'scrollbar-hide mt-10 flex w-full flex-row gap-8 overflow-x-auto',
+          )}
+        >
+          {services.map((service) => {
+            return (
+              <div key={service.title} className="w-2/3 shrink-0">
+                <div className="flex min-h-[185px] flex-col gap-2">
+                  <Typography
+                    variant="headlineSm"
+                    weight="semibold"
+                    className="text-[18px] text-white"
+                  >
+                    {service.title}
+                  </Typography>
+
+                  <Typography variant="bodyLg" className="text-[#C3C2C2]">
+                    {service.description}
+                  </Typography>
+                </div>
+
+                <Image
+                  src={service.image}
+                  alt={service.title}
+                  width={269}
+                  height={439}
+                  sizes="(max-width: 768px) 100vw, 100vw"
+                  className="mt-6 h-[439px] rounded-[12px]"
+                />
+              </div>
+            )
+          })}
+        </div>
+      </section>
+    )
+  }
+
   return (
-    <section className="mb-24 w-full md:mb-32">
+    <section className="mb-24 hidden w-full md:mb-32 md:block">
       <Container>
-        <Typography variant="bodyMd" className="mb-4 text-xs">
-          // OUR SERVICES
-        </Typography>
-        <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
-          Here&apos;s how empwr creates impact
-        </Typography>
+        <SectionHeading />
 
         <div className="mt-10 flex flex-col gap-4 lg:mt-12 lg:flex-row lg:gap-5">
           {services.map((service, index) => {
