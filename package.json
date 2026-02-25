@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy:staging": "npx vercel build --prod && npx vercel deploy --prebuilt --prod"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
