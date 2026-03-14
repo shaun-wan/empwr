@@ -52,7 +52,9 @@ export default function Input({
             'peer-placeholder-shown:top-3.5 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100',
             'peer-focus:top-1.5 peer-focus:-translate-y-4 peer-focus:scale-75',
             'bg-background',
-            error ? 'text-error peer-focus:text-error' : 'text-gray-500 peer-focus:text-white',
+            error
+              ? 'text-error peer-focus:text-error'
+              : 'peer-placeholder-shown:text-gray-500 peer-focus:text-white',
             disabled && 'bg-gray-100 text-gray-400',
           )}
         >

@@ -70,7 +70,7 @@ export default function CreatorsPage() {
                   'rounded-full border px-4 py-2 text-sm transition-colors',
                   isActive
                     ? 'border-white bg-white text-black'
-                    : 'border-white/20 bg-transparent text-white hover:border-white/60',
+                    : 'border-white bg-transparent text-white hover:border-white/80',
                 )}
               >
                 {category}

@@ -126,7 +126,7 @@ export default function ContactPage() {
     }
   }
 
-  if (isSuccess) {
+  if (isSubmitting) {
     return <Success />
   }
 
@@ -258,12 +258,6 @@ export default function ContactPage() {
             </Link>
             .
           </Typography>
-
-          {isSuccess && (
-            <Typography variant="bodyMd" className="text-primary">
-              Your enquiry was submitted successfully.
-            </Typography>
-          )}
 
           {submitError && (
             <Typography variant="bodyLg" className="text-error">
