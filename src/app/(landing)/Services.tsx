@@ -19,25 +19,25 @@ const services: Service[] = [
     title: 'Strategy for Social, PR & Creators',
     description:
       'We turn your brand goals into a focused communication blueprint, shaping what to say, how to say it, and where it lives.',
-    image: '/images/services/service-1.jpg',
+    image: '/images/services/service-strategy.jpg',
   },
   {
     title: 'Social Media Management & Content Production',
     description:
       'We plan, create, and manage content that stays on-brand, consistent, and built to engage communities across your pages.',
-    image: '/images/services/service-2.jpg',
+    image: '/images/services/service-social.png',
   },
   {
     title: 'Creator Campaigns & Long Term Engagement',
     description:
       'We partner with leading local creators across industries and content types to produce impactful campaigns that resonate.',
-    image: '/images/services/service-3.jpg',
+    image: '/images/services/service-creator.png',
   },
   {
     title: 'Events & PR Engagement',
     description:
       'We work with creators to deliver impactful event activations and PR engagement that build awareness and cultural relevance.',
-    image: '/images/services/service-4.jpg',
+    image: '/images/services/service-events.png',
   },
 ]
 
@@ -115,7 +115,7 @@ export default function Services() {
                   width={269}
                   height={439}
                   sizes="(max-width: 768px) 100vw, 100vw"
-                  className="mt-6 h-[439px] rounded-[12px]"
+                  className="mt-6 h-[439px] rounded-[12px] object-cover"
                   loading="lazy"
                 />
               </div>
