@@ -173,4 +173,16 @@
   .work-article p {
     @apply mt-3 text-base/7 text-white;
   }
+
+  .work-article ul {
+    @apply mt-3 list-disc pl-6;
+  }
+
+  .work-article ul li {
+    @apply text-base/7 text-white;
+  }
+
+  .work-article tiktok-embed {
+    @apply bg-red-700;
+  }
 }
