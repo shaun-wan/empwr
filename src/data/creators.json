@@ -62,34 +62,32 @@
   {
     "slug": "sofyan-k",
     "name": "Sofyan K",
-    "categories": ["VFX", "Travel"],
+    "categories": ["VFX", "Creative Video", "Entertainment", "Travel", "Lifestyle"],
     "image": "/images/creators/sofyan.jpg",
     "socials": [
       {
         "platform": "instagram",
-        "handle": "sofyanframes",
-        "audience": "267,800 followers"
+        "handle": "sofyank96",
+        "audience": "1.1m followers"
       },
       {
         "platform": "tiktok",
-        "handle": "sofyanframes",
-        "audience": "639,500 followers"
+        "handle": "sofyank96",
+        "audience": "3.2 followers"
       },
       {
         "platform": "youtube",
-        "handle": "sofyanframes",
-        "audience": "158,200 subscribers"
+        "handle": "sofyank96",
+        "audience": "760,000 subscribers"
       }
     ],
     "bio": [
-      "Sofyan K creates cinematic travel stories powered by practical VFX tricks, turning everyday city scenes into scroll-stopping moments.",
-      "From transition-heavy reels to destination mini-docs, his work blends technical precision with a playful visual signature."
+      "Sofyank is a Malaysian digital creator and VFX artist recognised for his signature illusion-style videos that blend cinematic storytelling with cutting-edge visual effects.",
+      "With a global audience across Instagram and Tiktok, Sofyank has built a strong reputation for transforming everyday moments into visually striking, 'magic-like' content that captivates viewers worldwide.",
+      "His work has earned international recognition, including collaborations with global celebrities and films, as well as partnerships with tourism boards and major brands.",
+      "Often compared to Zach King, Sofyank represents a new wave of Southeast Asian digital talent, bringing high-level VFX creativity to mainstream social content while showcasing Malaysian creators on the global stage."
     ],
-    "collaborations": [
-      "airasia-konnichiwa",
-      "heineken-champion-town",
-      "standard-chartered-5km-fun-run"
-    ]
+    "collaborations": ["proton-emas-5", "dead-by-daylight", "zakat-selangor"]
   },
   {
     "slug": "parvati-putri",
