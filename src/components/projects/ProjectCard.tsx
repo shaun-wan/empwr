@@ -22,7 +22,7 @@ export default function ProjectCard({
         className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
         sizes="(max-width: 768px) 100vw, 25vw"
       />
-      <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/0 to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-t from-black/60 via-black/0 to-transparent" />
 
       <div className="absolute right-4 bottom-4 left-4 z-10 md:pr-36">
         <Typography variant="headlineSm" weight="semibold" className="text-white">
