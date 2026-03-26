@@ -3,7 +3,11 @@
     "slug": "sofyan-k",
     "name": "Sofyan K",
     "categories": ["VFX", "Creative Video", "Entertainment", "Travel", "Lifestyle"],
-    "images": ["/images/creators/sofyank.jpg"],
+    "images": [
+      "/images/creators/sofyank/sofyank.jpg",
+      "/images/creators/sofyank/sofyank-2.jpg",
+      "/images/creators/sofyank/sofyank-3.jpg"
+    ],
     "socials": [
       {
         "platform": "instagram",
@@ -33,7 +37,12 @@
     "slug": "naskenyang",
     "name": "Naskenyang",
     "categories": ["Drama", "Comedy", "Entertainment", "Lifestyle"],
-    "images": ["/images/creators/naskenyang.jpeg"],
+    "images": [
+      "/images/creators/naskenyang/naskenyang.jpeg",
+      "/images/creators/naskenyang/naskenyang-2.jpeg",
+      "/images/creators/naskenyang/naskenyang-3.jpeg",
+      "/images/creators/naskenyang/naskenyang-4.jpeg"
+    ],
     "socials": [
       {
         "platform": "instagram",
