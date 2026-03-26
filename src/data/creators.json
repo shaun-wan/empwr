@@ -1,69 +1,9 @@
 [
   {
-    "slug": "izzy-the-fizzy",
-    "name": "Izzy the Fizzy",
-    "categories": ["Lifestyle", "Entertainment"],
-    "image": "/images/creators/izzy.jpg",
-    "socials": [
-      {
-        "platform": "instagram",
-        "handle": "izzythefizzy",
-        "audience": "510,200 followers"
-      },
-      {
-        "platform": "tiktok",
-        "handle": "izzythefizzy",
-        "audience": "510,200 followers"
-      },
-      {
-        "platform": "youtube",
-        "handle": "izzythefizzy",
-        "audience": "11,039 subscribers"
-      }
-    ],
-    "bio": [
-      "Meet Izzy the Fizzy, KL's favorite Gen Z chaos agent. Born and raised in the heart of Kuala Lumpur, Izzy blends high-energy lifestyle content with a sharp, self-deprecating wit that feels like a FaceTime call with your best friend.",
-      "Whether she's failing a viral kitchen hack or hitting seamless dance transitions in the middle of a crowded mall, she leans into the \"fizzy\" energy that defines her brand. From relatable \"main character\" struggles to rhythmic vibes, Izzy proves you can be iconic and a little bit awkward all at once."
-    ],
-    "collaborations": [
-      "heineken-champion-town",
-      "adidas-stella-mccartney",
-      "living-off-edge-podcast"
-    ]
-  },
-  {
-    "slug": "sarah",
-    "name": "Sarah",
-    "categories": ["Beauty", "Lifestyle"],
-    "image": "/images/creators/sarah.jpg",
-    "socials": [
-      {
-        "platform": "instagram",
-        "handle": "sarahdaily",
-        "audience": "384,100 followers"
-      },
-      {
-        "platform": "tiktok",
-        "handle": "sarahdaily",
-        "audience": "421,900 followers"
-      },
-      {
-        "platform": "youtube",
-        "handle": "sarahdaily",
-        "audience": "92,400 subscribers"
-      }
-    ],
-    "bio": [
-      "Sarah is a beauty-first storyteller known for polished tutorials, honest product breakdowns, and daily lifestyle edits that stay practical for real routines.",
-      "Her content bridges high-end looks with everyday wearability, making her a go-to voice for brands looking to connect with young, trend-aware audiences."
-    ],
-    "collaborations": ["adidas", "coca-cola", "montigo"]
-  },
-  {
     "slug": "sofyan-k",
     "name": "Sofyan K",
     "categories": ["VFX", "Creative Video", "Entertainment", "Travel", "Lifestyle"],
-    "image": "/images/creators/sofyan.jpg",
+    "image": "/images/creators/sofyank.jpg",
     "socials": [
       {
         "platform": "instagram",
@@ -88,6 +28,55 @@
       "Often compared to Zach King, Sofyank represents a new wave of Southeast Asian digital talent, bringing high-level VFX creativity to mainstream social content while showcasing Malaysian creators on the global stage."
     ],
     "collaborations": ["proton-emas-5", "dead-by-daylight", "zakat-selangor"]
+  },
+  {
+    "slug": "naskenyang",
+    "name": "Naskenyang",
+    "categories": ["Drama", "Comedy", "Entertainment", "Lifestyle"],
+    "image": "/images/creators/naskenyang.jpeg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "naszkenyang",
+        "audience": "925,000 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "naszkenyang",
+        "audience": "1.2m followers"
+      }
+    ],
+    "bio": [
+      "Nasz is a Malaysian content creator, actor, and digital storyteller recognised for his comedic skits and socially driven content.",
+      "With a strong and growing audience across social platforms, Nasz has built a loyal audience through short-form videos that blend humour with culturally relevant narratives, turning everyday moments into engaging and thought-provoking content.",
+      "His work often balances light-hearted entertainment with underlying social messages, allowing him to connect deeply with audiences while maintaining broad mainstream appeal.",
+      "Beyond digital platforms, Nasz continues to expand his presence into acting and branded content, positioning himself as a versatile entertainment creator within Malaysia's evolving content landscape."
+    ],
+    "collaborations": []
+  },
+  {
+    "slug": "tom",
+    "name": "Tom",
+    "categories": ["Food", "Creative Recipes", "Lifestyle"],
+    "image": "/images/creators/sarah.jpg",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "nomnom.by.tom",
+        "audience": "38,000 followers"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "nom_nom_tom",
+        "audience": "24,000 followers"
+      }
+    ],
+    "bio": [
+      "Tom, the creator behind Nomnom by Tom, is a Malaysian chef and digital creator specialising in premium culinary content. With a professional background in fine dining, he brings technical expertise and refined taste to every creation, transforming ingredients into visually stunning and flavour-forward dishes.",
+      "Through his signature short-form videos, Tom blends culinary artistry with storytelling, making sophisticated cooking approachable and inspiring for a digital audience. His content highlights both the craft and creativity behind modern gastronomy, appealing to food enthusiasts and lifestyle audiences alike.",
+      "Tom's work has positioned him as a go-to talent for brands and campaigns seeking premium, chef-led food content that balances elegance, creativity and engagement."
+    ],
+    "collaborations": []
   },
   {
     "slug": "parvati-putri",

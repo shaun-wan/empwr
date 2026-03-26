@@ -109,19 +109,20 @@ export default async function CreatorProfilePage({
       </section>
 
       <section className="pb-16 md:pb-24">
-        <h2 className="mb-6 text-3xl font-semibold text-white">Collaborations</h2>
-
         {collaborationProjects.length > 0 && (
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
-            {collaborationProjects.map((project, index) => (
-              <article
-                key={`${project.slug}-${index}`}
-                className="group overflow-hidden rounded-2xl bg-white/5"
-              >
-                <ProjectCard project={project} className="md:h-[280px]" />
-              </article>
-            ))}
-          </div>
+          <>
+            <h2 className="mb-6 text-3xl font-semibold text-white">Collaborations</h2>
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+              {collaborationProjects.map((project, index) => (
+                <article
+                  key={`${project.slug}-${index}`}
+                  className="group overflow-hidden rounded-2xl bg-white/5"
+                >
+                  <ProjectCard project={project} className="md:h-[280px]" />
+                </article>
+              ))}
+            </div>
+          </>
         )}
       </section>
     </Container>
