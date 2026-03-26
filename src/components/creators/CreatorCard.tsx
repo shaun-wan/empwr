@@ -16,7 +16,7 @@ type CreatorCardProps = Creator & {
 
 export default function CreatorCard({
   slug,
-  image,
+  images,
   name,
   categories,
   className,
@@ -31,7 +31,7 @@ export default function CreatorCard({
     >
       <AspectRatio ratio={12 / 19} className="relative">
         <Image
-          src={image}
+          src={images[0]}
           alt={`${name} creator card`}
           fill
           className="object-cover"

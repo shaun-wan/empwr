@@ -1,8 +1,7 @@
-import Image from 'next/image'
 import { notFound } from 'next/navigation'
 
+import CreatorImageCarousel from '@/components/creators/CreatorImageCarousel'
 import ProjectCard from '@/components/projects/ProjectCard'
-import { AspectRatio } from '@/components/ui/aspect-ratio'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
 import creatorsData from '@/data/creators.json'
@@ -32,19 +31,8 @@ export default async function CreatorProfilePage({
   return (
     <Container>
       <section className="py-10 md:py-14">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr] lg:gap-14">
-          {/* TODO: implement carousel */}
-          <div className="overflow-hidden rounded-2xl">
-            <AspectRatio ratio={4 / 5}>
-              <Image
-                src={creator.image}
-                alt={`${creator.name} portrait`}
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 90vw, 320px"
-              />
-            </AspectRatio>
-          </div>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[450px_1fr] lg:gap-14">
+          <CreatorImageCarousel images={creator.images} name={creator.name} />
 
           <div className="space-y-8">
             <div className="space-y-4">

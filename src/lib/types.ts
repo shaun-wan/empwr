@@ -14,7 +14,7 @@ export type Creator = {
   slug: string
   name: string
   categories: string[]
-  image: string
+  images: string[]
   bio?: string[]
   socials?: {
     platform: string

@@ -3,7 +3,7 @@
     "slug": "sofyan-k",
     "name": "Sofyan K",
     "categories": ["VFX", "Creative Video", "Entertainment", "Travel", "Lifestyle"],
-    "image": "/images/creators/sofyank.jpg",
+    "images": ["/images/creators/sofyank.jpg"],
     "socials": [
       {
         "platform": "instagram",
@@ -33,7 +33,7 @@
     "slug": "naskenyang",
     "name": "Naskenyang",
     "categories": ["Drama", "Comedy", "Entertainment", "Lifestyle"],
-    "image": "/images/creators/naskenyang.jpeg",
+    "images": ["/images/creators/naskenyang.jpeg"],
     "socials": [
       {
         "platform": "instagram",
@@ -58,7 +58,7 @@
     "slug": "tom",
     "name": "Tom",
     "categories": ["Food", "Creative Recipes", "Lifestyle"],
-    "image": "/images/creators/sarah.jpg",
+    "images": ["/images/creators/sarah.jpg"],
     "socials": [
       {
         "platform": "instagram",
@@ -82,7 +82,7 @@
     "slug": "parvati-putri",
     "name": "Parvati Putri",
     "categories": ["Wellness", "Beauty"],
-    "image": "/images/creators/pravati.jpg",
+    "images": ["/images/creators/pravati.jpg"],
     "socials": [
       {
         "platform": "instagram",
@@ -114,7 +114,7 @@
     "slug": "david-and-the-boys",
     "name": "David and the boys",
     "categories": ["Lifestyle", "Kids"],
-    "image": "/images/creators/david.jpg",
+    "images": ["/images/creators/david.jpg"],
     "socials": [
       {
         "platform": "instagram",
@@ -146,7 +146,7 @@
     "slug": "chewy",
     "name": "Chewy",
     "categories": ["Lifestyle", "Dogs"],
-    "image": "/images/creators/chewy.jpg",
+    "images": ["/images/creators/chewy.jpg"],
     "socials": [
       {
         "platform": "instagram",
