@@ -67,7 +67,7 @@
     "slug": "tom",
     "name": "Tom",
     "categories": ["Food", "Creative Recipes", "Lifestyle"],
-    "images": ["/images/creators/sarah.jpg"],
+    "images": ["/images/creators/tom/tom.jpg"],
     "socials": [
       {
         "platform": "instagram",
