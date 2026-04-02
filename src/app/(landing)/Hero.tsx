@@ -15,12 +15,12 @@ export default function Hero() {
           // TODO: change poster image
           poster="/hero-poster.jpg"
         >
-          <source src="/hero.mp4" type="video/mp4" />
+          <source src="/hero-test-v1.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
         {/* Overlay */}
-        <div className="bg-background/25 pointer-events-none absolute inset-0 h-screen" />
+        <div className="bg-background/35 pointer-events-none absolute inset-0 h-screen" />
 
         <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
           <Typography variant="displayLg" weight="semibold" className="text-[38px] text-white">
