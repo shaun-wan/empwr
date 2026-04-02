@@ -12,17 +12,20 @@
       {
         "platform": "instagram",
         "handle": "sofyank96",
-        "audience": "1.1m followers"
+        "audience": "1.1m followers",
+        "url": "https://www.instagram.com/sofyank96"
       },
       {
         "platform": "tiktok",
         "handle": "sofyank96",
-        "audience": "3.2 followers"
+        "audience": "3.2 followers",
+        "url": "https://www.tiktok.com/@sofyank96"
       },
       {
         "platform": "youtube",
         "handle": "sofyank96",
-        "audience": "760,000 subscribers"
+        "audience": "760,000 subscribers",
+        "url": "https://www.youtube.com/@sofyank96"
       }
     ],
     "bio": [
@@ -47,12 +50,14 @@
       {
         "platform": "instagram",
         "handle": "naszkenyang",
-        "audience": "925,000 followers"
+        "audience": "925,000 followers",
+        "url": "https://www.instagram.com/naszkenyang"
       },
       {
         "platform": "tiktok",
         "handle": "naszkenyang",
-        "audience": "1.2m followers"
+        "audience": "1.2m followers",
+        "url": "https://www.tiktok.com/@nazskenyang"
       }
     ],
     "bio": [
@@ -72,12 +77,14 @@
       {
         "platform": "instagram",
         "handle": "nomnom.by.tom",
-        "audience": "38,000 followers"
+        "audience": "38,000 followers",
+        "url": "https://www.instagram.com/nomnom.by.tom"
       },
       {
         "platform": "tiktok",
         "handle": "nom_nom_tom",
-        "audience": "24,000 followers"
+        "audience": "24,000 followers",
+        "url": "https://www.tiktok.com/@nom_nom_tom"
       }
     ],
     "bio": [

@@ -126,7 +126,7 @@ export default function ContactPage() {
     }
   }
 
-  if (isSubmitting) {
+  if (isSuccess) {
     return <Success />
   }
 

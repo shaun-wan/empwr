@@ -20,6 +20,7 @@ export type Creator = {
     platform: string
     handle: string
     audience: string
+    url: string
   }[]
   collaborations?: string[]
 }

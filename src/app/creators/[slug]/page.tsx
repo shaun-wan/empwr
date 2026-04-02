@@ -7,6 +7,7 @@ import Typography from '@/components/ui/typography'
 import creatorsData from '@/data/creators.json'
 import projectsData from '@/data/projects/projects.json'
 import { Creator, Project } from '@/lib/types'
+import Link from 'next/link'
 
 const creators = creatorsData as Creator[]
 const projects = projectsData as Project[]
@@ -57,7 +58,7 @@ export default async function CreatorProfilePage({
             </div>
 
             {creator.socials && creator.socials.length > 0 && (
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+              <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-3">
                 {creator.socials.map((social) => (
                   <div
                     key={`${creator.slug}-${social.platform}`}
@@ -70,10 +71,15 @@ export default async function CreatorProfilePage({
                     >
                       {social.platform}
                     </Typography>
-                    <div className="">
-                      <Typography variant="bodyLg" className="text-white">
-                        {social.handle}
-                      </Typography>
+                    <div className="flex flex-col gap-1">
+                      <Link href={social.url} target="_blank">
+                        <Typography
+                          variant="bodyLg"
+                          className="text-primary cursor-pointer underline"
+                        >
+                          {social.handle}
+                        </Typography>
+                      </Link>
                       <Typography variant="bodySm" className="text-gray-400">
                         {social.audience}
                       </Typography>
