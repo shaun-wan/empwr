@@ -34,29 +34,26 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Company name is required' }, { status: 400 })
     }
 
-    const response = data.enquiry === 'error' ? { error: 'Test error' } : { success: true }
+    const subject = `New ${data.enquiryType} enquiry from ${data.firstName} ${data.lastName}`
 
-    // TODO: Uncomment this when we have a real email setup
-    // const subject = `New ${data.enquiryType} enquiry from ${data.firstName} ${data.lastName}`
-
-    // const response = await resend.emails.send({
-    //   from: 'Empwr Contact Form <enquiry@empwr.asia>',
-    //   to: ['connect@empwr.asia'],
-    //   replyTo: data.email,
-    //   subject,
-    //   text: [
-    //     `Enquiring as: ${data.enquiryType}`,
-    //     `First Name: ${data.firstName}`,
-    //     `Last Name: ${data.lastName}`,
-    //     `Email: ${data.email}`,
-    //     `Mobile Number: ${data.mobileNumber}`,
-    //     ...((data.company && [`Company Name: ${data.company}`]) || []),
-    //     ...((data.socials && [`Social Account Links: ${data.socials}`]) || []),
-    //     '',
-    //     'Enquiry:',
-    //     data.enquiry,
-    //   ].join('\n'),
-    // })
+    const response = await resend.emails.send({
+      from: 'Empwr Contact Form <enquiry@empwr.asia>',
+      to: ['connect@empwr.asia'],
+      replyTo: data.email,
+      subject,
+      text: [
+        `Enquiring as: ${data.enquiryType}`,
+        `First Name: ${data.firstName}`,
+        `Last Name: ${data.lastName}`,
+        `Email: ${data.email}`,
+        `Mobile Number: ${data.mobileNumber}`,
+        ...((data.company && [`Company Name: ${data.company}`]) || []),
+        ...((data.socials && [`Social Account Links: ${data.socials}`]) || []),
+        '',
+        'Enquiry:',
+        data.enquiry,
+      ].join('\n'),
+    })
 
     return NextResponse.json({ success: !response.error }, { status: response.error ? 400 : 200 })
   } catch (error) {
