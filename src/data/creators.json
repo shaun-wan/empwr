@@ -95,95 +95,193 @@
     "collaborations": []
   },
   {
-    "slug": "parvati-putri",
-    "name": "Parvati Putri",
-    "categories": ["Wellness", "Beauty"],
-    "images": ["/images/creators/pravati.jpg"],
+    "slug": "dr-shirley",
+    "name": "Dr Shirley",
+    "categories": ["Education", "Health", "Functional Medicine", "Wellness"],
+    "images": ["/images/creators/dr-shirley/dr-shirley.jpg"],
     "socials": [
       {
         "platform": "instagram",
-        "handle": "parvatiputri",
-        "audience": "312,700 followers"
+        "handle": "drshirleykoeh",
+        "audience": "174,000 followers",
+        "url": "https://www.instagram.com/drshirleykoeh/ "
       },
       {
         "platform": "tiktok",
-        "handle": "parvatiputri",
-        "audience": "289,400 followers"
-      },
-      {
-        "platform": "youtube",
-        "handle": "parvatiputri",
-        "audience": "47,600 subscribers"
+        "handle": "drshirleykoeh",
+        "audience": "15,000 followers",
+        "url": "https://www.tiktok.com/@drshirleykoeh"
       }
     ],
     "bio": [
-      "Parvati Putri focuses on wellness-forward beauty content, sharing routines that combine skincare education, mindfulness, and healthy habits.",
-      "Her warm, calming presentation makes her a strong fit for long-term partnerships centered on confidence, care, and consistency."
+      "Dr Shirley is a Malaysian medical doctor and digital creator specialising in functional medicine, longevity, and holistic wellness. Credentialed as an IFMCP-certified practitioner with a background in aesthetics and a fellowship in Functional Psychiatry, she brings rare clinical depth to the wellness content space, bridging the gap between conventional medicine and root-cause health solutions.",
+      "Through her social platforms, Dr Shirley breaks down complex topics such as nutrition, hormonal health, gut health, biohacking, and reverse ageing into digestible, evidence based content for everyday audiences. Her personal health journey adds authenticity to her voice, making her message both credible and deeply relatable.",
+      "Dr Shirley has established herself as one of Malaysia's leading medical voices into the digital space, a trusted resource for audience seeking real, actionble guidance on how to live and age better. She is an ideal partner for health, wellness, and lifestyle brands looking to connect with a highly engaged, health conscious community."
     ],
-    "collaborations": [
-      "adidas-stella-mccartney",
-      "julies-pickleball-face-off-match",
-      "community-event-spotlight"
-    ]
+    "collaborations": []
   },
   {
-    "slug": "david-and-the-boys",
-    "name": "David and the boys",
-    "categories": ["Lifestyle", "Kids"],
-    "images": ["/images/creators/david.jpg"],
+    "slug": "yasmin-nadiah",
+    "name": "Yasmin",
+    "categories": ["Lifestyle", "Wellness", "Travel", "Yogi"],
+    "images": [
+      "/images/creators/yasmin-nadiah/yasmin-nadiah.jpg",
+      "/images/creators/yasmin-nadiah/yasmin-nadiah-2.jpg",
+      "/images/creators/yasmin-nadiah/yasmin-nadiah-3.jpg",
+      "/images/creators/yasmin-nadiah/yasmin-nadiah-4.jpg",
+      "/images/creators/yasmin-nadiah/yasmin-nadiah-5.jpg"
+    ],
     "socials": [
       {
         "platform": "instagram",
-        "handle": "davidandtheboys",
-        "audience": "228,900 followers"
+        "handle": "yasminnadiah",
+        "audience": "388,000 followers",
+        "url": "https://www.instagram.com/yasminnadiah"
       },
       {
         "platform": "tiktok",
-        "handle": "davidandtheboys",
-        "audience": "515,300 followers"
-      },
-      {
-        "platform": "youtube",
-        "handle": "davidandtheboys",
-        "audience": "133,000 subscribers"
+        "handle": "yasminnadiahofficial",
+        "audience": "192,000 followers",
+        "url": "https://www.tiktok.com/@yasminnadiahofficial"
       }
     ],
     "bio": [
-      "David and the boys are known for family-first lifestyle content, balancing humor, parenting moments, and relatable day-to-day chaos.",
-      "Their audience follows for authentic storytelling and brand collaborations that feel naturally integrated into real family routines."
+      "Yasmin Nadiah is a Malaysian actress, model and digital creator who has become one of the most recognised faces within Malaysia's Tamil Indian community. With background in Engineering, she took an unconventional path into entertainment, building her name through modelling, Tamil film appearances and a string of popular music video collaborations.",
+      "Her content spans wellness routines, travel advetures and genuine personality moments, making her platform feel grounded and inspiring. Commanding a strong, loyal following across Instagram and Tiktok, Yasmin drives deep engagement within the Malaysian Indian community and beyond. She is the ideal partner for brands in wellness, activewear, travel or mindful lifestyle storytelling that want healthy living credibility delivered through a face that is widely known and genuinely loved."
     ],
-    "collaborations": [
-      "community-event-spotlight",
-      "standard-chartered-5km-fun-run",
-      "living-off-edge-podcast"
-    ]
+    "collaborations": []
   },
   {
-    "slug": "chewy",
-    "name": "Chewy",
-    "categories": ["Lifestyle", "Dogs"],
-    "images": ["/images/creators/chewy.jpg"],
+    "slug": "genio",
+    "name": "Genio",
+    "categories": ["Food", "Easy Recipes", "Lifestyle"],
+    "images": ["/images/creators/genio/genio.jpg"],
     "socials": [
       {
         "platform": "instagram",
-        "handle": "chewythegoodboy",
-        "audience": "198,600 followers"
+        "handle": "geniuseatss",
+        "audience": "1.2m followers",
+        "url": "https://www.instagram.com/geniuseatss"
       },
       {
         "platform": "tiktok",
-        "handle": "chewythegoodboy",
-        "audience": "742,100 followers"
-      },
-      {
-        "platform": "youtube",
-        "handle": "chewythegoodboy",
-        "audience": "61,500 subscribers"
+        "handle": "geniuseatss",
+        "audience": "659,000 followers",
+        "url": "https://www.tiktok.com/@geniuseatss"
       }
     ],
     "bio": [
-      "Chewy is a lifestyle pet creator with a loyal audience drawn to playful skits, training wins, and wholesome home adventures.",
-      "With high shareability and strong community engagement, Chewy's content performs especially well for pet-friendly and family-oriented campaigns."
+      "Genie Ng, known online as Geniuseatss, is an Indonesian-born Chinese creator based between Sydney and Los Angeles, who has built one of the most visually compelling food channels in the Asian creator space. Originally a photographer, he carried his instinct for visual storytelling directly into cooking content, developing a signature style that is instantly recognisable.",
+      "His content centres on easy, accessible Asian comfort food, from creamy chicken ramen to garlic soy wings, all anchored by his recurring promise of simplicity. The formula works. Genio has cultivated a loyal, highly engaged audience that returns not just for the receipts but for the sensory experience his videos deliver.",
+      "His collaborations with brands like Coca-Cola, Taco Bell and Grab demonstrate his proven ability to integrate products cleanly into high-performing content without disruption the viewing experience. For food, kitchen, and lifestyle brands looking for a creator whose content is premium, platform-native and genuinely scroll-stopping, Genio is a standout choice."
     ],
-    "collaborations": ["montigo", "adidas", "coca-cola"]
+    "collaborations": []
+  },
+  {
+    "slug": "thenictionary",
+    "name": "Thenictionary",
+    "categories": ["Beauty", "Editing", "Creative", "Lifestyle"],
+    "images": ["/images/creators/thenictionary/thenictionary.jpg"],
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "thenictionary",
+        "audience": "176,000 followers",
+        "url": "https://www.instagram.com/thenictionary"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "thenictionary",
+        "audience": "302,000 followers",
+        "url": "https://www.tiktok.com/@thenictionary"
+      }
+    ],
+    "bio": [
+      "Nicole Chen, known online as Thenictionary, is a Malaysian beauty and creative content creator based in Kuala Lumpur. Self-described as an “editing fairy godmother”, she has built a reputation for expressive, adventurous makeup content that goes well beyond conventional beauty tutorials. From bold editorial looks to deeply personal storytelling, her platform is much about self-expression and authenticity as it is about technique.",
+      "Nicole came up through dance and social media strategy before finding her footing as one of Malaysia's more distinctive beauty voices. Her humour and personality shine through as much as her makeup and editing skills, making her content genuinely fun to watch. ",
+      "Commanding a strong cross-platform following across Instagram and Tiktok, she is a compelling partner for beauty, skincare, and lifestyle brands looking for a creator who leads with creativity, authenticity and point of view that is entirely her own. "
+    ],
+    "collaborations": []
+  },
+  {
+    "slug": "sir-fathi",
+    "name": "Sir Fathi",
+    "categories": ["Education", "Lifestyle"],
+    "images": ["/images/creators/sir-fathi/sir-fathi.jpg"],
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "fathihussein",
+        "audience": "479,000 followers",
+        "url": "https://www.instagram.com/fathihussein"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "mathsanova",
+        "audience": "715,000 followers",
+        "url": "https://www.tiktok.com/@mathsanova"
+      }
+    ],
+    "bio": [
+      "Fathi Hussein, widely known as Sir Fathi, is a Malaysian educator and digital creator who has done what few thought possible: made Additional Mathematics genuinely enjoyable for students across the country. A former accountant turned full-time teacher, he built his name through Maths Clinic and its online arm MCPlus before becoming one of Malaysia's most recognised faces in the education content space.",
+      "On Tiktok, Sir Fathi breaks down complex maths concepts into short, engaging videos that students actually want to watch. His approachable style and genuine passion for teaching have earned him a massive following and a win at the Gempak Most Wanted Awards 2024 for Digital Creator in the Motivation & Education category.",
+      "His content resonates with students, parents and young Malaysians. For brands in education, productivity, youth empowerment or everyday lifestyle looking to connect with a trusted, community-loved voice, Sir Fathi is one of the most credible and impactful partners in the Malaysian creator space."
+    ],
+    "collaborations": []
+  },
+  {
+    "slug": "bella-khan",
+    "name": "Bella Khan",
+    "categories": ["Beauty", "Entrepreneurship", "Lifestyle"],
+    "images": [
+      "/images/creators/bella-khan/bella-khan.jpg",
+      "/images/creators/bella-khan/bella-khan-2.jpg",
+      "/images/creators/bella-khan/bella-khan-3.jpg",
+      "/images/creators/bella-khan/bella-khan-4.jpg"
+    ],
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "bellakhann",
+        "audience": "806,000 followers",
+        "url": "https://www.instagram.com/bellakhann"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "bellakhann.bk",
+        "audience": "1.5m followers",
+        "url": "https://www.tiktok.com/@bellakhann.bk"
+      }
+    ],
+    "bio": [
+      "Bella Khan is a Malaysian lifestyle content creator, beauty influencer and entrepreneur who has grown into one of the country’s most recognisable digital personalities. What started as lifestyle and vlog content has evolved into a full personal brand, with Bella founding her own label BKdotmy and hair care line Vigorous Hair, turning her platform into a genuine business.",
+      "Her content spans beauty tutorials, hair care, family moments and everyday lifestyle, delivered with a warm and relatable energy that keeps her audience highly engaged. With a combined following of over 3 million across TikTok, Instagram and YouTube, she has built a loyal community that trusts her recommendations."
+    ],
+    "collaborations": []
+  },
+  {
+    "slug": "ze-oh",
+    "name": "Ze Oh",
+    "categories": ["Art", "Creative", "Lifestyle"],
+    "images": ["/images/creators/ze-oh/ze-oh.jpg"],
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "zeoh.3d",
+        "audience": "203,000 followers",
+        "url": "https://www.instagram.com/zeoh.3d"
+      },
+      {
+        "platform": "tiktok",
+        "handle": "zeoh.3d",
+        "audience": "305,000 followers",
+        "url": "https://www.tiktok.com/@zeoh.3d"
+      }
+    ],
+    "bio": [
+      "Ze Oh is a Malaysian digital artist and content creator known for blending 3D printing, CGI and VFX into visually satisfying, scroll-stopping content. His videos sit at the sweet spot between art and technology, turning complex creative processes into something anyone can enjoy watching.",
+      "Playful yet precise, his content has a personality that feels genuinely different from most creative channels online. With a strong following across Instagram and TikTok, Ze Oh is a great fit for brands in tech, design, gaming or lifestyle looking to reach a creative-minded audience through content that actually stands out."
+    ],
+    "collaborations": []
   }
 ]
