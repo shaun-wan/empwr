@@ -70,5 +70,16 @@
     "year": ["2026"],
     "clients": ["Toyota"],
     "engagement": "6.6m views, 152k engagement"
+  },
+  {
+    "title": "Dutch Lady x Khairul Aming",
+    "description": "A Ramadan-timed recipe and livestream commerce campaign that tapped into the season's heightened appetite for wholesome, home recipe content.",
+    "image": "/images/work/dutch-lady-khairul-aming.jpg",
+    "slug": "dutch-lady-x-khairul-aming",
+    "creators": ["@khairulaming"],
+    "services": ["Creator Engagement", "Live Selling"],
+    "year": ["2026"],
+    "clients": ["Dutch Lady"],
+    "engagement": "14.8m views, 1.1m engagement, RM415,134 GMV in 2 hours"
   }
 ]
