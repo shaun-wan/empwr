@@ -26,10 +26,26 @@ const creators = creatorsData as Creator[]
 export default function CreatorsPage() {
   const [selectedCategory, setSelectedCategory] = useState(ALL_CATEGORY)
 
-  const categories = useMemo(
-    () => [ALL_CATEGORY, ...Array.from(new Set(creators.flatMap((creator) => creator.categories)))],
-    [],
-  )
+  const categories = useMemo(() => {
+    // Count occurrences of each category
+    const categoryCount: Record<string, number> = {}
+    creators.forEach((creator) => {
+      creator.categories.forEach((category) => {
+        categoryCount[category] = (categoryCount[category] || 0) + 1
+      })
+    })
+
+    // Sort categories by count (descending), then alphabetically
+    const sortedCategories = Object.entries(categoryCount)
+      .sort((a, b) => {
+        if (b[1] === a[1]) return a[0].localeCompare(b[0])
+        return b[1] - a[1]
+      })
+      .map(([category]) => category)
+
+    // Prepend ALL_CATEGORY
+    return [ALL_CATEGORY, ...sortedCategories]
+  }, [])
 
   const filteredCreators = useMemo(() => {
     if (selectedCategory === ALL_CATEGORY) return creators
