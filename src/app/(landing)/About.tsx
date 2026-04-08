@@ -9,7 +9,7 @@ export default function About() {
   return (
     <section className="mb-24 w-full overflow-hidden md:mb-32">
       <Container>
-        <div className="flex min-h-[60vh] flex-col items-center justify-center px-6 text-center">
+        <div className="flex min-h-[90vh] flex-col items-center justify-center px-6 text-center lg:min-h-screen">
           {/* TODO: update tagline background image gif */}
           <Typography
             variant="displayLg"
