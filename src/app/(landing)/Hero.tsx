@@ -24,7 +24,7 @@ export default function Hero() {
 
         <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
           <Typography variant="displayLg" weight="semibold" className="text-[38px] text-white">
-            The Creator-led
+            Creator Powered
             <br />
             Social Company
           </Typography>

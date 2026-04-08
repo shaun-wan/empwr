@@ -29,15 +29,14 @@ export default function About() {
             weight="semibold"
             className="text-center text-[40px]/[45px]"
           >
-            Not an Agency Team. A Creator-forward Team
+            Led by a Creator-forward team
           </Typography>
           <div className="my-20 flex items-center justify-center">
             <Image src="/images/about.png" alt="Team" width={451} height={328} />
           </div>
           <Typography variant="headlineLg" className="text-center text-[28px] md:w-3/4">
-            empwr brings together more than a decade of industry leadership, creator excellence with
-            an engaged community, and talent development prowess built for the modern creator
-            economy
+            empwr combines real creator experience and deep social expertise, built for the modern
+            creator economy
           </Typography>
           <div className="mt-6 flex flex-col items-center justify-center md:mt-16">
             <Link href={NAV_LINK_URL.ABOUT}>

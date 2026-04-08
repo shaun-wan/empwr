@@ -10,9 +10,9 @@ export default function Intro() {
           culture, and strategy.
           <br />
           <br />
-          What started as a shared frustration with how brands work with creators became a
-          deliberate decision to build something better that&apos;s creator-led, insight-driven, and
-          culturally relevant.
+          What started as a shared frustration with how brands approach content, became a deliberate
+          decision to build something better that&apos;s creator-led, insight-driven, and culturally
+          relevant.
         </Typography>
       </div>
 
