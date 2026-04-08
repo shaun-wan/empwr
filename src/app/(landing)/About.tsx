@@ -29,11 +29,19 @@ export default function About() {
             weight="semibold"
             className="text-center text-[40px]/[45px]"
           >
-            Led by a Creator-forward team
+            Led by a Creator-forward Team
           </Typography>
-          <div className="my-20 flex items-center justify-center">
-            <Image src="/images/about.png" alt="Team" width={451} height={328} />
+          <div className="my-16 flex w-full items-center justify-center">
+            <div className="relative h-[402px] w-full overflow-hidden rounded-lg md:h-[456px] md:w-[675px]">
+              <Image
+                src="/images/team-test-v1.jpg"
+                alt="Team photo"
+                fill
+                style={{ objectFit: 'cover', objectPosition: '50% 80%' }}
+              />
+            </div>
           </div>
+
           <Typography variant="headlineLg" className="text-center text-[28px] md:w-3/4">
             empwr combines real creator experience and deep social expertise, built for the modern
             creator economy
