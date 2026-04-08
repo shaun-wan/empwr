@@ -34,5 +34,5 @@ export type Project = {
   services: string[]
   year: string[]
   clients: string[]
-  engagement: string
+  engagement: string[]
 }

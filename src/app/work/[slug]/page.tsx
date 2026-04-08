@@ -1,7 +1,7 @@
 import PageHeader from '@/components/PageHeader'
 import Container from '@/components/ui/container'
 import Typography from '@/components/ui/typography'
-import projectsData from '@/data/projects/projects.json'
+import projects from '@/data/projects/projects.json'
 import { Project } from '@/lib/types'
 import { notFound } from 'next/navigation'
 
@@ -33,7 +33,7 @@ const getProjectDetails = (project: Project): ProjectDetail[] => [
   },
   {
     label: 'Engagement',
-    values: [project.engagement],
+    values: project.engagement,
   },
 ]
 
@@ -51,11 +51,7 @@ export default async function ProjectDetailsPage({
   params: Promise<{ slug: string }>
 }) {
   const { slug } = await params
-  const projects = (projectsData as Project[]).map((project) => ({
-    ...project,
-    engagement: `Total views: Over ${project.engagement}`,
-  }))
-  const project = projects.find((item) => item.slug === slug)
+  const project = (projects as Project[]).find((item) => item.slug === slug)
 
   if (!project) {
     notFound()

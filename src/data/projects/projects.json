@@ -8,7 +8,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production", "VFX"],
     "year": ["2025"],
     "clients": ["PRO-NET"],
-    "engagement": "255k views, 15k engagement"
+    "engagement": ["255k views", "15k engagement"]
   },
   {
     "title": "Dead by Daylight",
@@ -19,7 +19,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production", "VFX"],
     "year": ["2025"],
     "clients": ["Dead by Daylight"],
-    "engagement": "351k views, 45k engagement"
+    "engagement": ["351k views", "45k engagement"]
   },
   {
     "title": "Proton Saga/Merdeka",
@@ -30,7 +30,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production", "VFX"],
     "year": ["2025"],
     "clients": ["Proton"],
-    "engagement": "284k views, 20k engagement"
+    "engagement": ["284k views", "20k engagement"]
   },
   {
     "title": "Zakat Selangor",
@@ -47,7 +47,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production"],
     "year": ["2025"],
     "clients": ["Zakat Selangor"],
-    "engagement": "288k views, 18k engagement"
+    "engagement": ["288k views", "18k engagement"]
   },
   {
     "title": "Wrigley's Doublemint",
@@ -58,7 +58,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production", "VFX"],
     "year": ["2025"],
     "clients": ["Doublemint"],
-    "engagement": "230k views, 12k engagement"
+    "engagement": ["230k views", "12k engagement"]
   },
   {
     "title": "Toyota Vios Hybrid Electric",
@@ -69,7 +69,7 @@
     "services": ["Creator Engagement", "Creative Strategy", "Video Production"],
     "year": ["2026"],
     "clients": ["Toyota"],
-    "engagement": "6.6m views, 152k engagement"
+    "engagement": ["6.6m views", "152k engagement"]
   },
   {
     "title": "Dutch Lady x Khairul Aming",
@@ -80,6 +80,6 @@
     "services": ["Creator Engagement", "Live Selling"],
     "year": ["2026"],
     "clients": ["Dutch Lady"],
-    "engagement": "14.8m views, 1.1m engagement, RM415,134 GMV in 2 hours"
+    "engagement": ["14.8m views", "1.1m engagement", "RM415,134 GMV in 2 hours"]
   }
 ]
