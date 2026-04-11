@@ -22,14 +22,18 @@ export default function Team() {
               className="bg-background h-full gap-0 rounded-2xl border-[#591E0C] p-0 text-white shadow-none"
             >
               <div className="p-3">
-                <Image
-                  src={image}
-                  alt={name}
-                  width={308}
-                  height={245}
-                  className="w-full rounded-xl object-cover"
-                />
+                <div className="relative aspect-square w-full">
+                  <Image
+                    src={image}
+                    alt={name}
+                    fill
+                    className="rounded-xl"
+                    objectFit="cover"
+                    sizes="(max-width: 768px) 100vw, 500px"
+                  />
+                </div>
               </div>
+
               <CardContent className="px-4 pt-1 pb-5">
                 <CardTitle className="text-[20px] font-medium">{name}</CardTitle>
                 <CardDescription className="mt-2 text-base text-white">{role}</CardDescription>

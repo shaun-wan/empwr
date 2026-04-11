@@ -1,23 +1,18 @@
 [
-  { "name": "Hou Yin", "role": "Co-Founder and CEO", "image": "/images/team/hou-yin.png" },
+  { "name": "Hou Yin", "role": "Co-Founder and CEO", "image": "/images/team/hou-yin.jpg" },
   {
     "name": "SofianK",
     "role": "Co-Founder & Chief of Content",
-    "image": "/images/team/sofian.png"
+    "image": "/images/team/sofiank.jpg"
   },
   {
     "name": "Jane Chia",
     "role": "Co-Founder & Chief of Operations",
-    "image": "/images/team/jane-chia.png"
+    "image": "/images/team/jane-chia.jpg"
   },
   {
     "name": "Eric Sheak",
     "role": "Head of Social",
-    "image": "/images/team/eric-sheak.png"
-  },
-  {
-    "name": "Melody Khoo",
-    "role": "Head of Strategy",
-    "image": "/images/team/melody-khoo.png"
+    "image": "/images/team/eric-sheak.jpg"
   }
 ]
