@@ -9,12 +9,13 @@ export default function About() {
   return (
     <section className="mb-24 w-full overflow-hidden md:mb-32">
       <Container>
-        <div className="flex min-h-[60vh] flex-col items-center justify-center px-6 text-center">
-          {/* TODO: update tagline background image gif */}
+        <div className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center">
           <Typography
             variant="displayLg"
             weight="semibold"
-            className="bg-[url('/tagline.gif')] bg-cover bg-clip-text bg-center text-[40px] text-transparent md:w-3/4 md:text-[57px]/[64px]"
+            className="bg-[url('/loop.gif')] bg-cover bg-clip-text bg-center text-[40px] text-transparent md:w-3/4 md:text-[57px]/[64px]"
+            // alternative option:
+            // className="text-opacity-50 bg-[url('/loop2.gif')] bg-cover bg-clip-text bg-top text-[40px] text-transparent md:w-3/4 md:text-[57px]/[64px]"
           >
             We help brands earn relevance by building social culture with creators
           </Typography>
