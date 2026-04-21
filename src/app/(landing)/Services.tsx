@@ -88,9 +88,9 @@ function MobileView() {
                 src={service.image}
                 alt={service.title}
                 width={269}
-                height={439}
+                height={388}
                 sizes="(max-width: 768px) 100vw, 100vw"
-                className="mt-6 h-[439px] rounded-[12px] object-cover"
+                className="mt-6 h-[388px] rounded-[12px] object-cover"
                 loading="lazy"
               />
             </div>
@@ -144,7 +144,7 @@ export default function Services() {
                 key={service.title}
                 onClick={() => handleCardClick(index)}
                 className={cn(
-                  'relative cursor-pointer rounded-[12px] border p-5 text-left transition-[flex,border-color,flex-basis] duration-500 ease-out lg:min-h-[520px] lg:p-6',
+                  'relative cursor-pointer rounded-[12px] border p-5 text-left transition-[flex,border-color,flex-basis] duration-500 ease-out lg:min-h-[494px] lg:p-6',
                   isActive
                     ? 'border-[#73260F] lg:flex-[2.2] lg:basis-[608px]'
                     : 'border-white/20 hover:border-white/35 lg:flex-1 lg:basis-[200px]',
