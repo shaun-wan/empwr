@@ -69,7 +69,10 @@ export default function Typography({
   className,
   children,
   ...props
-}: TextProps & VariantProps<typeof textStyles>): React.JSX.Element {
+}: TextProps &
+  VariantProps<typeof textStyles> & {
+    dangerouslySetInnerHTML?: { __html: string }
+  }): React.JSX.Element {
   const HtmlTextTag = htmlTextSemantics[variant] as keyof React.JSX.IntrinsicElements
 
   return (
