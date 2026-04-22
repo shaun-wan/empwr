@@ -7,7 +7,7 @@ import clsx from 'clsx'
 import Fade from 'embla-carousel-fade'
 import useEmblaCarousel from 'embla-carousel-react'
 import Image from 'next/image'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 
 const QUOTE_ICON_PADDING_MOBILE = 'w-[50px]'
 
@@ -98,6 +98,8 @@ export default function Testimonials() {
   const [scrollProgress, setScrollProgress] = useState(0)
   const [selectedIndex, setSelectedIndex] = useState(0)
   const [autoplayResetKey, setAutoplayResetKey] = useState(0)
+  const [slideHeight, setSlideHeight] = useState<number | undefined>(undefined)
+  const slideRefs = useRef<(HTMLDivElement | null)[]>([])
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [Fade()])
 
   const testimonials = testimonialsData as Testimonial[]
@@ -147,6 +149,24 @@ export default function Testimonials() {
     }
   }, [autoplayResetKey, emblaApi])
 
+  useEffect(() => {
+    const activeSlide = slideRefs.current[selectedIndex]
+    if (!activeSlide) return
+
+    const updateHeight = () => {
+      setSlideHeight(activeSlide.getBoundingClientRect().height)
+    }
+
+    updateHeight()
+
+    const resizeObserver = new ResizeObserver(updateHeight)
+    resizeObserver.observe(activeSlide)
+
+    return () => {
+      resizeObserver.disconnect()
+    }
+  }, [selectedIndex])
+
   return (
     <section className="mb-24 w-full overflow-hidden md:mb-32">
       <Container>
@@ -185,10 +205,20 @@ export default function Testimonials() {
               ))}
             </div>
 
-            <div ref={emblaRef} className="overflow-hidden">
-              <div className="flex">
-                {testimonials.map((testimonial) => (
-                  <div key={testimonial.name} className="min-w-0 flex-[0_0_100%]">
+            <div
+              ref={emblaRef}
+              className="overflow-hidden transition-[height] duration-300 ease-out"
+              style={{ height: slideHeight }}
+            >
+              <div className="flex items-start">
+                {testimonials.map((testimonial, index) => (
+                  <div
+                    key={testimonial.name}
+                    ref={(el) => {
+                      slideRefs.current[index] = el
+                    }}
+                    className="min-w-0 flex-[0_0_100%]"
+                  >
                     <TestimonialBlock {...testimonial} scrollProgress={scrollProgress} />
                   </div>
                 ))}
