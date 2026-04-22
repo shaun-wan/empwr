@@ -2,9 +2,7 @@ import InstagramIcon from '@/components/icons/InstagramIcon'
 import LinkedInIcon from '@/components/icons/LinkedInIcon'
 import MoveUpRightIcon from '@/components/icons/MoveUpRightIcon'
 import TikTokIcon from '@/components/icons/TikTokIcon'
-import { Button } from '@/components/ui/button'
 import Container from '@/components/ui/container'
-import Input from '@/components/ui/input'
 import Typography from '@/components/ui/typography'
 import { SOCIAL_MEDIA_LINKS } from '@/lib/constants'
 import Image from 'next/image'
@@ -17,20 +15,11 @@ export default function Footer() {
         <footer className="border-t border-gray-300">
           <div className="py-12 md:py-16">
             <div className="mb-12 grid grid-cols-1 gap-8 md:grid-cols-4 md:gap-12">
-              <div className="col-span-2 flex flex-col gap-4 md:w-3/4">
-                <Typography variant="displaySm" weight="semibold" className="text-white">
-                  Stay in the loop
+              {/* Copyright display for desktop */}
+              <div className="hidden flex-col gap-4 md:flex">
+                <Typography variant="bodyLg" className="text-gray-300">
+                  © {new Date().getFullYear()} Empwr Asia
                 </Typography>
-                <Typography variant="bodyMd" className="text-white">
-                  Sign up for our newsletter and join the empwr community
-                </Typography>
-
-                <div className="flex flex-col gap-4 sm:flex-row">
-                  <Input label="Email" type="email" />
-                  <Button size="md" className="whitespace-nowrap">
-                    Subscribe
-                  </Button>
-                </div>
               </div>
 
               <div className="flex flex-col gap-8">
@@ -57,7 +46,26 @@ export default function Footer() {
                     Contact us
                   </Link>
                 </Typography>
+                {/* Privacy Policy and Terms of Use display for mobile */}
                 <div className="flex flex-col gap-8 md:hidden">
+                  <Typography variant="titleMd">
+                    <Link
+                      href="/privacy-policy"
+                      className="hover:text-primary text-white transition-colors"
+                    >
+                      Privacy Policy
+                    </Link>
+                  </Typography>
+                  <Typography variant="titleMd">
+                    <Link href="/terms" className="hover:text-primary text-white transition-colors">
+                      Terms of Use
+                    </Link>
+                  </Typography>
+                </div>
+              </div>
+
+              <div className="hidden flex-col gap-8 md:flex">
+                <div className="flex flex-col gap-8">
                   <Typography variant="titleMd">
                     <Link
                       href="/privacy-policy"
@@ -140,7 +148,7 @@ export default function Footer() {
               </a>
             </div>
 
-            <div className="my-12 md:my-24">
+            <div className="my-12 md:mt-24 md:mb-2">
               <div className="hidden md:flex">
                 <Image
                   src="/images/logo-white.svg"
@@ -161,19 +169,12 @@ export default function Footer() {
               </div>
             </div>
 
-            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row md:justify-start">
+            {/* Copyright display for mobile */}
+            <div className="flex flex-col items-center justify-center gap-6 sm:flex-row md:hidden">
               <div className="flex items-center gap-2">
                 <Typography variant="bodyLg" className="text-gray-300">
                   © {new Date().getFullYear()} Empwr Asia
                 </Typography>
-              </div>
-              <div className="hidden items-center gap-6 md:flex">
-                <Link href="/privacy-policy" className="text-gray-300">
-                  <Typography variant="bodyLg">Privacy Policy</Typography>
-                </Link>
-                <Link href="/terms" className="text-gray-300">
-                  <Typography variant="bodyLg">Terms of Use</Typography>
-                </Link>
               </div>
             </div>
           </div>
