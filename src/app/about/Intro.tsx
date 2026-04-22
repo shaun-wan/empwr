@@ -17,15 +17,30 @@ export default function Intro() {
       </div>
 
       <div className="relative my-24 flex w-11/12 flex-col items-center justify-center text-center">
-        <Image
-          src="/images/about/born-to-create.jpg"
-          alt="Born to Create"
-          width={1072}
-          height={395}
-          className="h-[395px] w-full rounded-md object-cover"
-        />
+        <div className="relative h-[395px] w-full">
+          <Image
+            src="/images/about/team.jpg"
+            alt="Born to Create"
+            width={1072}
+            height={395}
+            className="h-[395px] w-full rounded-md"
+            style={{ objectFit: 'cover', objectPosition: '50% 60%' }}
+          />
+          <div
+            className="pointer-events-none absolute inset-0 rounded-md"
+            style={{
+              background: 'rgba(183, 52, 12, 0.4)',
+              mixBlendMode: 'multiply',
+            }}
+          />
+        </div>
+
         <div className="absolute inset-0 flex items-center justify-center">
-          <Typography variant="displayLg" weight="semibold" className="text-white md:mb-10">
+          <Typography
+            variant="displayLg"
+            weight="semibold"
+            className="w-3/4 text-white md:mb-10 md:w-full"
+          >
             Born to Create
           </Typography>
         </div>

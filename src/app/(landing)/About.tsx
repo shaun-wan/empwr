@@ -35,7 +35,7 @@ export default function About() {
           <div className="my-8 flex w-full items-center justify-center md:my-16">
             <div className="relative h-[402px] w-full overflow-hidden rounded-lg md:h-[456px] md:w-[675px]">
               <Image
-                src="/images/team-test-v1.jpg"
+                src="/images/about/team.jpg"
                 alt="Team photo"
                 fill
                 style={{ objectFit: 'cover', objectPosition: '50% 80%' }}
