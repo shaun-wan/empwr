@@ -29,7 +29,7 @@ export default function Believes() {
           <Typography variant="bodyMd" className="text-xs text-white">
             // WHAT WE BELIEVE IN
           </Typography>
-          <Typography variant="displayMd" weight="semibold" className="mt-2 text-[40px]/[45px]">
+          <Typography variant="displayMd" weight="semibold" className="mt-2">
             Leveraging Creator-led Thinking
           </Typography>
         </div>
@@ -37,11 +37,11 @@ export default function Believes() {
         <div className="mx-auto mt-12 grid max-w-6xl gap-10 md:mt-16 md:grid-cols-3 md:gap-12">
           {beliefs.map(({ title, kicker, body }) => (
             <article key={title}>
-              <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
+              <Typography variant="displaySm" weight="semibold">
                 {title}
               </Typography>
               <div className="my-3 h-px w-full bg-[#73260F]" />
-              <Typography variant="titleMd" weight="bold" className="text-xl text-white">
+              <Typography variant="headlineSm" weight="bold" className="text-xl text-white">
                 {kicker}
               </Typography>
               <Typography variant="bodyLg" className="mt-4 whitespace-pre-line text-white">

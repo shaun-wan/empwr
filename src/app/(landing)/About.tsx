@@ -11,9 +11,9 @@ export default function About() {
       <Container>
         <div className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center">
           <Typography
-            variant="displayLg"
+            variant="displayMd"
             weight="semibold"
-            className="bg-[url('/loop.gif')] bg-cover bg-clip-text bg-center text-[40px] text-transparent md:w-3/4 md:text-[57px]/[64px]"
+            className="bg-[url('/loop.gif')] bg-cover bg-clip-text bg-center text-transparent md:w-3/4"
             // alternative option:
             // className="text-opacity-50 bg-[url('/loop2.gif')] bg-cover bg-clip-text bg-top text-[40px] text-transparent md:w-3/4 md:text-[57px]/[64px]"
           >
@@ -32,7 +32,7 @@ export default function About() {
           >
             Led by a Creator-forward Team
           </Typography>
-          <div className="my-16 flex w-full items-center justify-center">
+          <div className="my-8 flex w-full items-center justify-center md:my-16">
             <div className="relative h-[402px] w-full overflow-hidden rounded-lg md:h-[456px] md:w-[675px]">
               <Image
                 src="/images/team-test-v1.jpg"
@@ -43,7 +43,7 @@ export default function About() {
             </div>
           </div>
 
-          <Typography variant="headlineLg" className="text-center text-[28px] md:w-3/4">
+          <Typography variant="headlineMd" className="text-center md:w-3/4">
             empwr combines real creator experience and deep social expertise, built for the modern
             creator economy
           </Typography>

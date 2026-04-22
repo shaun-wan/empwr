@@ -7,11 +7,7 @@ export default function Team() {
   return (
     <section className="pb-16 text-white md:pb-24">
       <div className="flex flex-col items-center">
-        <Typography
-          variant="displayMd"
-          weight="semibold"
-          className="text-center text-[40px]/[45px]"
-        >
+        <Typography variant="displayMd" weight="semibold" className="text-center">
           Meet the Team
         </Typography>
 

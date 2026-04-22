@@ -41,7 +41,7 @@ export default function Creators() {
         <Typography variant="bodyMd" className="mb-4 text-xs">
           // OUR CREATORS
         </Typography>
-        <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
+        <Typography variant="displayMd" weight="semibold">
           Collaborate with creators who shape culture
         </Typography>
       </Container>

@@ -37,11 +37,7 @@ export default async function CreatorProfilePage({
 
           <div className="space-y-8">
             <div className="space-y-4">
-              <Typography
-                variant="displaySm"
-                weight="semibold"
-                className="text-white md:text-[40px]/[45px]"
-              >
+              <Typography variant="displaySm" weight="semibold" className="text-white">
                 {creator.name}
               </Typography>
 
@@ -67,7 +63,7 @@ export default async function CreatorProfilePage({
                     <Typography
                       variant="headlineSm"
                       weight="bold"
-                      className="w-2/5 text-lg text-white capitalize md:w-auto"
+                      className="w-2/5 text-white capitalize md:w-auto"
                     >
                       {social.platform}
                     </Typography>

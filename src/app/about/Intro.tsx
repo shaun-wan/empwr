@@ -5,7 +5,7 @@ export default function Intro() {
   return (
     <section className="my-16 flex w-full flex-col items-center justify-center md:my-28">
       <div className="flex w-full flex-col items-center justify-center text-center md:w-3/5 xl:w-3/4">
-        <Typography variant="headlineLg" className="text-2xl">
+        <Typography variant="headlineMd">
           <span className="text-primary">empwr</span> was built at the intersection of creators,
           culture, and strategy.
           <br />
@@ -25,18 +25,14 @@ export default function Intro() {
           className="h-[395px] w-full rounded-md object-cover"
         />
         <div className="absolute inset-0 flex items-center justify-center">
-          <Typography
-            variant="displayMd"
-            weight="semibold"
-            className="text-[50px]/[64px] text-white md:mb-10 md:text-[80px]/[64px]"
-          >
+          <Typography variant="displayLg" weight="semibold" className="text-white md:mb-10">
             Born to Create
           </Typography>
         </div>
       </div>
 
       <div className="flex w-full flex-col items-center justify-center text-center md:w-3/5 2xl:w-3/4">
-        <Typography variant="headlineLg" className="text-2xl">
+        <Typography variant="headlineMd">
           empwr exists to help creators and brands create work that feels human. Not templated, not
           corporate, not forced.
           <br />

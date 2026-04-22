@@ -21,7 +21,7 @@ export default function Projects() {
         <Typography variant="bodyMd" className="mb-4 text-xs">
           // OUR WORK
         </Typography>
-        <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
+        <Typography variant="displayMd" weight="semibold">
           Latest Collaborations
         </Typography>
 

@@ -47,7 +47,7 @@ function SectionHeading() {
       <Typography variant="bodyMd" className="mb-4 text-xs">
         // OUR SERVICES
       </Typography>
-      <Typography variant="displayMd" weight="semibold" className="text-[40px]/[45px]">
+      <Typography variant="displayMd" weight="semibold">
         Here&apos;s how empwr creates impact
       </Typography>
     </>
@@ -71,11 +71,7 @@ function MobileView() {
           return (
             <div key={service.title} className="w-2/3 shrink-0">
               <div className="flex min-h-[185px] flex-col gap-2">
-                <Typography
-                  variant="headlineSm"
-                  weight="semibold"
-                  className="text-[18px] text-white"
-                >
+                <Typography variant="headlineSm" weight="semibold" className="text-white">
                   {service.title}
                 </Typography>
 
@@ -90,7 +86,7 @@ function MobileView() {
                 width={269}
                 height={388}
                 sizes="(max-width: 768px) 100vw, 100vw"
-                className="mt-6 h-[388px] rounded-[12px] object-cover"
+                className="mt-2 h-[388px] rounded-[12px] object-cover"
                 loading="lazy"
               />
             </div>
@@ -192,13 +188,17 @@ export default function Services() {
                       isActive && 'lg:w-[260px] lg:min-w-[260px]',
                     )}
                   >
-                    <Typography variant="headlineSm" weight="semibold" className="text-white">
+                    <Typography
+                      variant={isActive ? 'headlineMd' : 'headlineSm'}
+                      weight="semibold"
+                      className="text-white"
+                    >
                       {service.title}
                     </Typography>
 
                     <Typography
                       variant="bodyLg"
-                      className={cn('mt-6 text-[18px] text-[#C3C2C2]', !isActive && 'lg:mt-auto')}
+                      className={cn('mt-6 text-[#C3C2C2]', !isActive && 'lg:mt-auto')}
                     >
                       {service.description}
                     </Typography>

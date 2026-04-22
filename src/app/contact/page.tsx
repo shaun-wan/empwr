@@ -134,10 +134,7 @@ export default function ContactPage() {
     <Container>
       <section className="grid gap-10 pb-16 md:grid-cols-[1fr_2fr] md:gap-16 md:pb-24">
         <div className="pt-6">
-          <Typography
-            variant="displayMd"
-            className="text-[40px]/[45px] font-semibold md:font-medium"
-          >
+          <Typography variant="displayMd" className="font-semibold md:font-medium">
             Contact Us
           </Typography>
           <Typography variant="bodyMd" className="mt-4 text-[#C3C2C2]">

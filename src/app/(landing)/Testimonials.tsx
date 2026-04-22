@@ -51,10 +51,7 @@ const TestimonialBlock = ({
           </Typography>
         </div>
         <div className="flex-1">
-          <Typography
-            variant="headlineMd"
-            className="w-full text-lg text-white md:w-5/6 md:text-[28px]/[38px]"
-          >
+          <Typography variant="headlineSm" className="w-full text-lg text-white md:w-5/6">
             {quote}
           </Typography>
         </div>
@@ -63,10 +60,10 @@ const TestimonialBlock = ({
       <div className="flex grow md:hidden">
         <div className={`${QUOTE_ICON_PADDING_MOBILE}`} />
         <div className="mt-6">
-          <Typography variant="headlineSm" weight="medium" className="text-lg text-white">
+          <Typography variant="headlineSm" weight="medium" className="text-white">
             {name}
           </Typography>
-          <Typography variant="bodyLg" className="mt-1 text-sm text-gray-400">
+          <Typography variant="bodyLg" className="mt-1 text-gray-400">
             {title}
           </Typography>
         </div>
@@ -134,11 +131,7 @@ export default function Testimonials() {
         <Typography variant="bodyMd" className="mb-4 text-xs text-white/70">
           // TESTIMONIALS
         </Typography>
-        <Typography
-          variant="displayMd"
-          weight="semibold"
-          className="text-[38px]/[44px] text-white md:text-[48px]/[54px]"
-        >
+        <Typography variant="displayMd" weight="semibold" className="text-white">
           Authentic Collaborations, Real Results
         </Typography>
 

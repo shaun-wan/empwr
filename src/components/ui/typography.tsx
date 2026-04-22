@@ -30,23 +30,23 @@ export type TextProps = {
 const textStyles = cva('', {
   variants: {
     variant: {
-      displayLg: 'text-[45px]/[52px] md:text-[57px]/[64px] font-normal tracking-normal',
-      displayMd: 'text-[45px]/[52px] md:text-[45px]/[52px] font-normal tracking-normal',
-      displaySm: 'text-[36px]/[44px] md:text-[36px]/[44px] font-normal tracking-normal',
+      displayLg: 'text-[38px]/[44px] md:text-[57px]/[64px] font-normal tracking-normal',
+      displayMd: 'text-[32px]/[40px] md:text-[40px]/[46px] font-normal tracking-normal',
+      displaySm: 'text-[28px]/[36px] md:text-[36px]/[44px] font-normal tracking-normal',
 
-      headlineLg: 'text-[32px]/[40px] md:text-[32px]/[40px] font-normal',
-      headlineMd: 'text-[28px]/[36px] md:text-[28px]/[36px] font-normal',
-      headlineSm: 'text-2xl md:text-2xl font-normal', // 24px
+      headlineLg: 'text-[28px]/[36px] md:text-[32px]/[40px] font-normal',
+      headlineMd: 'text-[20px]/[26px] md:text-[28px]/[31px] font-normal',
+      headlineSm: 'text-[18px]/[24px] md:text-[20px]/[26px] font-normal',
 
       titleLg: 'text-[22px]/[28px] md:text-[22px]/[28px] font-normal tracking-normal',
-      titleMd: 'text-base md:text-base font-medium tracking-normal', // 16px
+      titleMd: 'text-sm md:text-base font-medium tracking-normal', // 16px
       titleSm: 'text-sm md:text-sm font-medium tracking-normal', // 14px
 
       labelLg: 'text-sm md:text-sm font-medium tracking-normal', // 14px
       labelMd: 'text-xs md:text-xs font-medium tracking-normal', // 12px
       labelSm: 'text-[11px]/4 md:text-[11px]/4 font-medium tracking-normal', // 10px
 
-      bodyLg: 'text-base md:text-base font-normal tracking-normal', // 16px
+      bodyLg: 'text-sm md:text-base font-normal tracking-normal', // 16px
       bodyMd: 'text-sm md:text-sm font-normal tracking-normal', // 14px
       bodySm: 'text-xs md:text-xs font-normal tracking-normal', // 12px
     },

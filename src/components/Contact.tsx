@@ -24,11 +24,7 @@ export default function Contact() {
         />
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="px-6 text-center md:px-12">
-            <Typography
-              variant="displayMd"
-              weight="medium"
-              className="text-[34px]/[40px] text-white"
-            >
+            <Typography variant="displayMd" weight="medium" className="text-white">
               Got questions? {isMobile ? <br /> : ''}A wild idea?
             </Typography>
             <Typography variant="bodyMd" className="mt-4 text-orange-100">
