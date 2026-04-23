@@ -12,7 +12,10 @@ import creatorsData from '@/data/creators.json'
 import { Creator } from '@/lib/types'
 import Link from 'next/link'
 
-const creators = creatorsData as Creator[]
+// TODO: Temporary filter out creators with no images
+const creators = (creatorsData as Creator[]).filter(
+  (creator) => !['genio', 'sir-fathi'].includes(creator.slug),
+)
 
 export default function Creators() {
   const creatorsList = [...creators, ...creators]

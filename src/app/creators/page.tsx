@@ -21,7 +21,10 @@ import { cn } from '@/lib/utils'
 const CREATORS_PER_PAGE = 20
 const ALL_CATEGORY = 'All'
 
-const creators = creatorsData as Creator[]
+// TODO: Temporary filter out creators with no images
+const creators = (creatorsData as Creator[]).filter(
+  (creator) => !['genio', 'sir-fathi'].includes(creator.slug),
+)
 
 export default function CreatorsPage() {
   const [selectedCategory, setSelectedCategory] = useState(ALL_CATEGORY)
