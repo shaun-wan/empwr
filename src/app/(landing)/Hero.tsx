@@ -12,10 +12,9 @@ export default function Hero() {
           playsInline
           disablePictureInPicture
           preload="metadata"
-          // TODO: change poster image
-          poster="/hero-poster.jpg"
+          poster="/hero.jpg"
         >
-          <source src="/hero-test-v2.mp4" type="video/mp4" />
+          <source src="/hero.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
