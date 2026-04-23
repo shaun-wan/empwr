@@ -79,7 +79,7 @@ export default function Header() {
         <Container>
           <header className="h-[88px] w-full bg-transparent text-white md:h-[134px]">
             <div className="mx-auto flex h-full items-center justify-between">
-              <div className="shrink-0">
+              <div className="mt-2 shrink-0 md:mt-0">
                 <Link href={NAV_LINK_URL.HOME}>
                   <Image
                     src="/images/logo-orange.svg"
