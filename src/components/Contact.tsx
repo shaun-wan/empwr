@@ -32,7 +32,7 @@ export default function Contact() {
             </Typography>
 
             <Link href={NAV_LINK_URL.CONTACT}>
-              <Button variant="outline" size={isMobile ? 'sm' : 'md'} className="mt-8">
+              <Button variant="outline" size="md" className="mt-8">
                 Contact us
               </Button>
             </Link>
