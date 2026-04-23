@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
           <PageHeader title="Privacy Policy" />
 
           <Typography variant="bodyMd" className="text-gray-400">
-            Last Updated: February 10, 2026
+            Last Updated: April 23, 2026
           </Typography>
 
           <Typography variant="bodyMd" className="mt-10 text-gray-300">

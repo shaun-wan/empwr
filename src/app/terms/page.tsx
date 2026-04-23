@@ -11,7 +11,7 @@ export default function TermsPage() {
           <PageHeader title="Terms of Use" />
 
           <Typography variant="bodyMd" className="text-gray-400">
-            Last Revised: February 10, 2026
+            Last Revised: April 23, 2026
           </Typography>
 
           <Typography variant="bodyMd" className="mt-10 text-gray-300">
