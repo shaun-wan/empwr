@@ -2,7 +2,6 @@ import { ContactFormPayload } from '@/lib/types'
 import { NextResponse } from 'next/server'
 import { Resend } from 'resend'
 
-const resend = new Resend(process.env.RESEND_API_KEY ?? 'api_key')
 const REQUIRED_FIELDS: (keyof ContactFormPayload)[] = [
   'enquiryType',
   'firstName',
@@ -13,6 +12,12 @@ const REQUIRED_FIELDS: (keyof ContactFormPayload)[] = [
 ]
 
 export async function POST(request: Request) {
+  if (!process.env.RESEND_API_KEY) {
+    throw new Error('Unable to send contact email. Please try again later.')
+  }
+
+  const resend = new Resend(process.env.RESEND_API_KEY ?? 'api_key')
+
   try {
     const data = (await request.json()) as ContactFormPayload
 
